@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "markets": [
+    {
+      "id": "hokidraw",
+      "name": "HokiDraw",
+      "url": "https:\/\/hokidraw.com\/history.html",
+      "parserType": "hokidraw_accordion",
+      "defaultDigits": 4
+    }
+  ]
+}
