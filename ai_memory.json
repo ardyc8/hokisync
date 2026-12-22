@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "updatedAt": 1797918985389,
+  "memories": [
+    {
+      "id": "hokidraw_14146_1797918255245",
+      "marketId": "hokidraw",
+      "createdAt": 1797918255245,
+      "latestPeriod": "14146",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 516,
+      "filterLabel": "Semua Data (516 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 516 data HokiDraw menunjukkan distribusi angka acak wajar dengan rasio Ganjil-Genap berimbang, sementara backtest terbaru mempertahankan performa stabil di atas rata-rata acak.",
+      "observationNotes": "Uji Chi-Square menunjukkan data berada dalam batas keacakan normal. | Performa backtest stabil di atas rata-rata acak setelah evaluasi periode terbaru. | Jeda terlama saat ini dipegang oleh digit 0 pada posisi ekor.",
+      "backtestNote": "2 periode baru | Pantauan [0,1,3,4]: muncul 4\/8 digit (50.0% vs ekspektasi 40.0% — di atas rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14144_1797909868776",
+      "marketId": "hokidraw",
+      "createdAt": 1797909868776,
+      "latestPeriod": "14144",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 514,
+      "filterLabel": "Semua Data (514 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 514 baris HokiDraw menunjukkan distribusi angka yang acak wajar, di mana performa pantauan stabil di atas rata-rata acak dibanding evaluasi sebelumnya.",
+      "observationNotes": "Rasio ganjil dan genap seimbang di angka 50 persen. | Kemunculan digit kembar tercatat cukup tinggi mencapai 48.2 persen. | Performa pantauan digit 0, 1, 3, dan 4 bertahan di atas ekspektasi acak.",
+      "backtestNote": "",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14144_1797909791241",
+      "marketId": "hokidraw",
+      "createdAt": 1797909791241,
+      "latestPeriod": "14144",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 514,
+      "filterLabel": "Semua Data (514 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 514 baris HokiDraw menunjukkan distribusi angka yang acak wajar, di mana hasil backtest terbaru memperlihatkan performa pantauan tetap stabil di atas rata-rata acak.",
+      "observationNotes": "Rasio Ganjil dan Genap sangat seimbang di angka 50 persen berbanding 50 persen. | Angka kecil mendominasi tipis atas angka besar dengan rasio 52.9 persen berbanding 47.1 persen. | Evaluasi backtest terkini naik di atas ekspektasi acak dengan tingkat kemunculan",
+      "backtestNote": "8 periode baru | Pantauan [0,1,3,4]: muncul 17\/32 digit (53.1% vs ekspektasi 40.0% — di atas rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14136_1797909568426",
+      "marketId": "hokidraw",
+      "createdAt": 1797909568426,
+      "latestPeriod": "14136",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 506,
+      "filterLabel": "Semua Data (506 baris)",
+      "watchedDigits": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 506 baris data HokiDraw menunjukkan distribusi angka yang acak wajar dengan rasio Ganjil Genap berimbang, sementara backtest terbaru menunjukkan performa pantauan menurun di bawah ekspektasi.",
+      "observationNotes": "Uji keacakan Chi-Square berada di angka 15.64 yang mengindikasikan pola stabil. | Rasio Ganjil dan Genap sangat seimbang di kisaran 50.1 berbanding 49.9 persen. | Evaluasi backtest terbaru menunjukkan tren penurunan pencapaian digit pantauan dibanding periode ",
+      "backtestNote": "3 periode baru | Pantauan [0,1]: muncul 2\/12 digit (16.7% vs ekspektasi 20.0% — di bawah rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14133_1797870862426",
+      "marketId": "hokidraw",
+      "createdAt": 1797870862427,
+      "latestPeriod": "14133",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 503,
+      "filterLabel": "Semua Data (503 baris)",
+      "watchedDigits": [
+        0,
+        1
+      ],
+      "summaryText": "Analisis 503 data HokiDraw menunjukkan distribusi angka yang acak wajar dengan rasio Ganjil Genap berimbang, sementara hasil backtest terbaru turun di bawah ekspektasi acak.",
+      "observationNotes": "Uji Chi-Square berada dalam batas acak wajar. | Rasio Ganjil Genap stabil seimbang sekitar 50 berbanding 50. | Performa evaluasi backtest terbaru turun menjadi 25 persen.",
+      "backtestNote": "1 periode baru | Pantauan [0,1,3,4]: muncul 1\/4 digit (25.0% vs ekspektasi 40.0% — di bawah rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14132_1797865987655",
+      "marketId": "hokidraw",
+      "createdAt": 1797865987655,
+      "latestPeriod": "14132",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 502,
+      "filterLabel": "Semua Data (502 baris)",
+      "watchedDigits": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 502 data HokiDraw menunjukkan distribusi angka yang acak wajar dengan rasio Ganjil Genap berimbang, sementara evaluasi backtest menunjukkan performa pantauan naik ke 50 persen di atas ekspektasi acak.",
+      "observationNotes": "Uji keacakan Chi-Square tetap stabil dalam batas wajar tanpa anomali ekstrem. | Rasio besar dan kecil menunjukkan dominasi tipis pada angka kategori kecil. | Potensi kemunculan angka kembar atau twin terpantau stabil di kisaran 48 persen.",
+      "backtestNote": "4 periode baru | Pantauan [0,1,3,4]: muncul 8\/16 digit (50.0% vs ekspektasi 40.0% — di atas rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14128_1797853202798",
+      "marketId": "hokidraw",
+      "createdAt": 1797853202798,
+      "latestPeriod": "14128",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 498,
+      "filterLabel": "Semua Data (498 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 498 data HokiDraw menunjukkan distribusi angka yang acak wajar dengan rasio ganjil genap dan besar kecil yang stabil, di mana evaluasi sebelumnya menunjukkan hasil pantauan sempat berada di bawah ekspektasi.",
+      "observationNotes": "Distribusi ganjil genap dan besar kecil terjaga seimbang di kisaran 50 persen. | Uji keacakan Chi-Square berada pada angka 15.49 yang menandakan pola natural. | Backtest periode sebelumnya menunjukkan akurasi pantauan sempat sedikit menurun dari rata-rata acak",
+      "backtestNote": "1 periode baru | Pantauan [0,1,6]: muncul 1\/4 digit (25.0% vs ekspektasi 30.0% — di bawah rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14127_1797851165788",
+      "marketId": "hokidraw",
+      "createdAt": 1797851165788,
+      "latestPeriod": "14127",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 497,
+      "filterLabel": "Semua Data (497 baris)",
+      "watchedDigits": [
+        1,
+        0,
+        6
+      ],
+      "summaryText": "Analisis 497 data HokiDraw menunjukkan distribusi angka yang acak wajar dengan rasio ganjil genap dan besar kecil yang seimbang.",
+      "observationNotes": "Uji Chi-Square sebesar 15.83 membuktikan data berada dalam batas acak wajar. | Rasio ganjil genap sangat seimbang di kisaran 50.1 banding 49.9 persen. | Digit 8 memiliki jeda kemunculan terlama mencapai 26 draw pada posisi ekor.",
+      "backtestNote": "",
+      "source": "local"
+    }
+  ]
+}
