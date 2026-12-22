@@ -1,7 +1,167 @@
 {
   "version": 1,
-  "updatedAt": 1797924469027,
+  "updatedAt": 1797955593729,
   "memories": [
+    {
+      "id": "hokidraw_14157_1797955326014",
+      "marketId": "hokidraw",
+      "createdAt": 1797955326014,
+      "latestPeriod": "14157",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 24,
+      "filterLabel": "Harian: Sel, 22 Des 26 (24 baris)",
+      "watchedDigits": [
+        3,
+        2,
+        4,
+        8
+      ],
+      "summaryText": "Analisis HokiDraw menunjukkan dominasi digit kecil dan genap dengan evaluasi pantauan yang sempat turun ke 25.0% dari ekspektasi acak.",
+      "observationNotes": "Evaluasi pantauan terbaru menunjukkan akurasi 25.0%, berada di bawah rata-rata acak. | Rasio genap memimpin di angka 53.1% dan kategori kecil di 57.3%. | Jeda terlama tercatat pada digit 0 di posisi ekor selama 24 periode.",
+      "backtestNote": "4 periode baru | Pantauan [2,3,4,8]: muncul 4\/16 digit (25.0% vs ekspektasi 40.0% — di bawah rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14153_1797942773348",
+      "marketId": "hokidraw",
+      "createdAt": 1797942773348,
+      "latestPeriod": "14153",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 20,
+      "filterLabel": "Harian: Sel, 22 Des 26 (20 baris)",
+      "watchedDigits": [
+        3,
+        8,
+        2,
+        4
+      ],
+      "summaryText": "Analisis HokiDraw memperlihatkan dominasi digit genap dan kecil, berbalik dari tren seimbang sebelumnya dengan evaluasi pantauan mencapai 75.0% di atas rata-rata acak.",
+      "observationNotes": "Rasio Ganjil Genap berada di 42.5% banding 57.5%, memperkuat tren dominasi angka genap. | Rasio Besar Kecil menunjukkan angka kecil 0-4 mendominasi di level 57.5%. | Evaluasi pantauan angka kuat sebelumnya naik signifikan mencapai 75.0% dibanding ekspektasi ac",
+      "backtestNote": "",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14153_1797942706447",
+      "marketId": "hokidraw",
+      "createdAt": 1797942706447,
+      "latestPeriod": "14153",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 20,
+      "filterLabel": "Harian: Sel, 22 Des 26 (20 baris)",
+      "watchedDigits": [
+        3,
+        8,
+        2,
+        4
+      ],
+      "summaryText": "Analisis HokiDraw memperlihatkan dominasi digit genap dan kecil, berbalik dari tren seimbang sebelumnya.",
+      "observationNotes": "Rasio Genap dan Kecil meningkat menjadi 57.5 persen dibandingkan periode sebelumnya. | Backtest menunjukkan akurasi pantauan mencapai 75.0 persen, berada di atas rata-rata acak. | Digit 0 memiliki jeda kemunculan terpanjang pada posisi ekor sebanyak 20 draw.",
+      "backtestNote": "1 periode baru | Pantauan [2,3,4,8]: muncul 3\/4 digit (75.0% vs ekspektasi 40.0% — di atas rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14152_1797938887542",
+      "marketId": "hokidraw",
+      "createdAt": 1797938887542,
+      "latestPeriod": "14152",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 19,
+      "filterLabel": "Harian: Sel, 22 Des 26 (19 baris)",
+      "watchedDigits": [
+        3,
+        8,
+        2,
+        4
+      ],
+      "summaryText": "Analisis 19 baris HokiDraw menunjukkan dominasi angka genap dan kecil, berbalik dari tren seimbang pada periode sebelumnya.",
+      "observationNotes": "Rasio genap 55.3 persen dan kecil 57.9 persen mendominasi data terbaru. | Backtest pantauan menunjukkan akurasi 37.5 persen yang sesuai ekspektasi acak. | Potensi kembar masih stabil di kisaran sepertiga dari total periode.",
+      "backtestNote": "4 periode baru | Pantauan [0,3,4,8]: muncul 6\/16 digit (37.5% vs ekspektasi 40.0% — sesuai ekspektasi acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14148_1797924862928",
+      "marketId": "hokidraw",
+      "createdAt": 1797924862928,
+      "latestPeriod": "14148",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 15,
+      "filterLabel": "Harian: Sel, 22 Des 26 (15 baris)",
+      "watchedDigits": [
+        4,
+        0,
+        3,
+        8
+      ],
+      "summaryText": "Analisis 15 data HokiDraw menunjukkan dominasi angka kecil dan genap yang meningkat, berbalik dari rasio seimbang pada periode sebelumnya.",
+      "observationNotes": "Rasio Ganjil\/Genap berbalik menjadi 43.3% banding 56.7% mendominasi genap. | Rasio Besar\/Kecil menunjukkan dominasi angka kecil 0-4 sebesar 63.3%. | Perbandingan dengan memori sebelumnya menunjukkan pergeseran tren dari stabil seimbang menjadi condong ke angka",
+      "backtestNote": "",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14148_1797924725173",
+      "marketId": "hokidraw",
+      "createdAt": 1797924725173,
+      "latestPeriod": "14148",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 15,
+      "filterLabel": "Harian: Sel, 22 Des 26 (15 baris)",
+      "watchedDigits": [
+        4,
+        0,
+        3,
+        8
+      ],
+      "summaryText": "Analisis 15 data HokiDraw menunjukkan peningkatan dominasi angka kecil dan genap, berbalik dari rasio seimbang sebelumnya.",
+      "observationNotes": "Rasio Ganjil\/Genap bergeser ke 43.3% banding 56.7%, menunjukkan dominasi genap yang meningkat. | Kategori Kecil mendominasi dengan 63.3% mengalahkan kategori Besar pada periode ini. | Evaluasi tren menunjukkan performa digit pantauan 0, 1, 3, dan 4 tetap berad",
+      "backtestNote": "",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14148_1797924654591",
+      "marketId": "hokidraw",
+      "createdAt": 1797924654591,
+      "latestPeriod": "14148",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 15,
+      "filterLabel": "Harian: Sel, 22 Des 26 (15 baris)",
+      "watchedDigits": [
+        4,
+        0,
+        3,
+        8
+      ],
+      "summaryText": "Analisis 15 baris data HokiDraw menunjukkan dominasi angka kecil dan genap yang meningkat dibanding riwayat sebelumnya.",
+      "observationNotes": "Rasio Ganjil Genap bergeser menjadi 43.3 persen berbanding 56.7 persen. | Rasio Besar Kecil didominasi oleh angka kecil sebesar 63.3 persen. | Uji Chi-Square menunjukkan keacakan yang masih dalam batas wajar.",
+      "backtestNote": "",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14148_1797924503043",
+      "marketId": "hokidraw",
+      "createdAt": 1797924503043,
+      "latestPeriod": "14148",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 518,
+      "filterLabel": "Semua Data (518 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 518 data HokiDraw menunjukkan rasio ganjil genap stabil seimbang 50 persen dengan tren uji keacakan yang mulai condong.",
+      "observationNotes": "Rasio ganjil genap stabil di angka 50 persen berbanding 50 persen. | Performa pantauan angka kuat sebelumnya tetap berada di atas rata-rata acak. | Uji Chi-Square menunjukkan sedikit pergeseran tren yang perlu dipantau kembali.",
+      "backtestNote": "",
+      "source": "local"
+    },
     {
       "id": "hokidraw_14148_1797924208302",
       "marketId": "hokidraw",
