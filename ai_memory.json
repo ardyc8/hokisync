@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": 1797918985389,
+  "updatedAt": 1797924469027,
   "memories": [
+    {
+      "id": "hokidraw_14148_1797924208302",
+      "marketId": "hokidraw",
+      "createdAt": 1797924208302,
+      "latestPeriod": "14148",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 518,
+      "filterLabel": "Semua Data (518 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 518 data HokiDraw menunjukkan distribusi angka yang stabil dengan rasio ganjil genap berimbang 50 persen, sementara evaluasi backtest terbaru mempertahankan performa di atas rata-rata acak.",
+      "observationNotes": "Rasio Ganjil Genap berada pada titik ekuilibrium sempurna 50:50. | Kelompok angka kecil 0-4 sedikit mendominasi dengan 52.9 persen dibanding kelompok besar. | Evaluasi backtest menunjukkan pantauan digit 0, 1, 3, dan 4 konsisten melampaui ekspektasi acak.",
+      "backtestNote": "",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14148_1797924189161",
+      "marketId": "hokidraw",
+      "createdAt": 1797924189161,
+      "latestPeriod": "14148",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 518,
+      "filterLabel": "Semua Data (518 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "summaryText": "Analisis 518 data HokiDraw menunjukkan distribusi angka yang cukup acak dengan rasio Ganjil-Genap berimbang 50:50 serta performa backtest yang stabil di atas ekspektasi.",
+      "observationNotes": "Uji Chi-Square menunjukkan sedikit kecondongan pada beberapa digit yang perlu dipantau ulang. | Performa backtest mempertahankan kestabilan di atas rata-rata acak dibanding periode sebelumnya. | Jeda terlama saat ini dipegang oleh digit 0 pada posisi ekor deng",
+      "backtestNote": "2 periode baru | Pantauan [0,1,3,4]: muncul 6\/8 digit (75.0% vs ekspektasi 40.0% — di atas rata-rata acak)",
+      "source": "local"
+    },
     {
       "id": "hokidraw_14146_1797918255245",
       "marketId": "hokidraw",
