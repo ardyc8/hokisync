@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": 1798052602800,
+  "version": 3,
+  "updatedAt": 1798054624055,
   "coreLessons": [
     {
       "id": "les_ai_1798052591909_0",
@@ -76,9 +76,150 @@
       "createdAt": 1798052591909,
       "updatedAt": 1798052591930,
       "source": "ai_consolidated"
+    },
+    {
+      "id": "les_1798054448387",
+      "marketId": "hokidraw",
+      "digitsMode": 0,
+      "title": "Temuan Analisis AI",
+      "content": "Analisis HokiDraw 554 baris menunjukkan distribusi stabil mendekati acak normal dengan Chi-Square 16.33. Evaluasi periode terbaru menunjukkan pergeseran pada tren ekor. | Paket: 2545 (twin 5), 0152 (twin netral), 4452 (twin 4), 5960 (genap besar)",
+      "category": "TWIN",
+      "confidenceScore": 65,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798054448387,
+      "updatedAt": 1798054448387,
+      "source": "local"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "pat_hokidraw_4d_G-B-T0-S",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "signature": "G-B-T0-S",
+      "humanLabel": "Ganjil•Besar•NoTwin•SumSedang",
+      "occurrences": 39,
+      "topNextDigits": "0(15%),1(15%),2(15%)",
+      "nextOddPct": 51.282051282051285,
+      "nextBigPct": 33.333333333333336,
+      "nextTwinPct": 41.02564102564103,
+      "lastMatchedPeriod": "",
+      "lastPredictedDigits": "0,1,2",
+      "evalHits": 0,
+      "evalTrials": 0,
+      "confidenceScore": 52,
+      "updatedAt": 1798054566834
+    },
+    {
+      "id": "pat_hokidraw_4d_G-B-T1-T",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "signature": "G-B-T1-T",
+      "humanLabel": "Ganjil•Besar•Twin•SumBesar",
+      "occurrences": 30,
+      "topNextDigits": "6(16%),3(13%),4(13%)",
+      "nextOddPct": 46.666666666666664,
+      "nextBigPct": 46.666666666666664,
+      "nextTwinPct": 40,
+      "lastMatchedPeriod": "",
+      "lastPredictedDigits": "6,3,4",
+      "evalHits": 0,
+      "evalTrials": 0,
+      "confidenceScore": 52,
+      "updatedAt": 1798054566836
+    },
+    {
+      "id": "pat_hokidraw_4d_G-B-T1-S",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "signature": "G-B-T1-S",
+      "humanLabel": "Ganjil•Besar•Twin•SumSedang",
+      "occurrences": 30,
+      "topNextDigits": "9(20%),1(16%),4(16%)",
+      "nextOddPct": 56.666666666666664,
+      "nextBigPct": 36.666666666666664,
+      "nextTwinPct": 56.666666666666664,
+      "lastMatchedPeriod": "14184",
+      "lastPredictedDigits": "9,1,4",
+      "evalHits": 0,
+      "evalTrials": 0,
+      "confidenceScore": 52,
+      "updatedAt": 1798054566825
+    },
+    {
+      "id": "pat_hokidraw_4d_N-B-T1-S",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "signature": "N-B-T1-S",
+      "humanLabel": "Genap•Besar•Twin•SumSedang",
+      "occurrences": 18,
+      "topNextDigits": "4(22%),3(16%),7(16%)",
+      "nextOddPct": 44.44444444444444,
+      "nextBigPct": 44.44444444444444,
+      "nextTwinPct": 38.888888888888886,
+      "lastMatchedPeriod": "",
+      "lastPredictedDigits": "4,3,7",
+      "evalHits": 0,
+      "evalTrials": 0,
+      "confidenceScore": 52,
+      "updatedAt": 1798054566838
     }
   ],
   "memories": [
+    {
+      "id": "hokidraw_14184_1798054566787",
+      "marketId": "hokidraw",
+      "createdAt": 1798054566787,
+      "latestPeriod": "14184",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 554,
+      "filterLabel": "Semua Data (554 baris)",
+      "watchedDigits": [
+        5,
+        8,
+        1,
+        3
+      ],
+      "summaryText": "Data HokiDraw 554 baris menunjukkan distribusi stabil mendekati acak normal dengan Chi-Square 16.33, di mana akurasi historis tercatat 32.8% dan rumus Mistik Lama memimpin.",
+      "observationNotes": "Sampel data 554 baris sudah sangat memadai untuk meminimalisir bias statistik. | Rumus Mistik Lama memiliki akurasi tertinggi di posisi Ekor sebesar 11.9%. | Profil kumulatif akurasi 32.8% menunjukkan perlunya penyesuaian ekspektasi karena sedikit di bawah aca",
+      "backtestNote": "",
+      "source": "local",
+      "trackedCombos": [
+        "15830 (twin 5)",
+        "25452 (twin 5)",
+        "01529 (netral)",
+        "44526 (twin 4)"
+      ]
+    },
+    {
+      "id": "hokidraw_14184_1798054327312",
+      "marketId": "hokidraw",
+      "createdAt": 1798054327312,
+      "latestPeriod": "14184",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 554,
+      "filterLabel": "Semua Data (554 baris)",
+      "watchedDigits": [
+        5,
+        8,
+        1,
+        3
+      ],
+      "summaryText": "Analisis HokiDraw 554 baris menunjukkan distribusi stabil mendekati acak normal dengan Chi-Square 16.33. Evaluasi periode terbaru menunjukkan pergeseran pada tren ekor.",
+      "observationNotes": "Sampel kuat 554 draw memastikan validitas statistik terjaga. | Jeda ekstrem terlihat pada digit 4 dengan jeda 36 dan digit 6 dengan jeda 31. | Rumus Mistik Lama menjadi acuan paling konsisten pada posisi ekor.",
+      "backtestNote": "1 periode baru | Pantauan [0,1,3,4]: muncul 1\/4 digit (25.0% vs ekspektasi 40.0% — di bawah rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "2545 (twin 5)",
+        "0152 (twin netral)",
+        "4452 (twin 4)",
+        "5960 (genap besar)"
+      ]
+    },
     {
       "id": "hokidraw_14183_1798049924631",
       "marketId": "hokidraw",
