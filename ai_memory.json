@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": 1798026506209,
+  "updatedAt": 1798047491826,
   "memories": [
+    {
+      "id": "hokidraw_14180_1798038929242",
+      "marketId": "hokidraw",
+      "createdAt": 1798038929242,
+      "latestPeriod": "14180",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 550,
+      "filterLabel": "Semua Data (550 baris)",
+      "watchedDigits": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "summaryText": "Data HokiDraw 550 baris menunjukkan distribusi stabil dengan rasio ganjil-genap berimbang serta evaluasi backtest konsisten mendekati standar acak normal.",
+      "observationNotes": "Evaluasi 3 periode terbaru menunjukkan akurasi pantauan Ekor di atas rata-rata acak normal. | Rumus Mistik Lama mencatat tingkat kecocokan historis tertinggi sebesar 11.7 persen. | Profil kumulatif jangka panjang tetap selaras dengan ekspektasi probabilitas ac",
+      "backtestNote": "3 periode baru | Pantauan [0,1,3,4]: muncul 4\/12 digit (33.3% vs ekspektasi 40.0% — di bawah rata-rata acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14177_1798030500698",
+      "marketId": "hokidraw",
+      "createdAt": 1798030500698,
+      "latestPeriod": "14177",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 547,
+      "filterLabel": "Semua Data (547 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "summaryText": "Data HokiDraw 547 baris menunjukkan sebaran stabil dengan rasio ganjil-genap berimbang serta evaluasi backtest konsisten mendekati standar acak normal.",
+      "observationNotes": "Uji Chi-Square 16.56 menunjukkan data masih berada dalam batas keacakan yang wajar. | Rasio ganjil genap 50.1 banding 49.9 serta besar kecil 47.1 banding 52.9 menunjukkan keseimbangan distribusi. | Rumus Mistik Lama mencatatkan kecocokan historis tertinggi seb",
+      "backtestNote": "1 periode baru | Pantauan [0,1,3,4]: muncul 2\/4 digit (50.0% vs ekspektasi 40.0% — di atas rata-rata acak)",
+      "source": "local"
+    },
     {
       "id": "hokidraw_14176_1798026491199",
       "marketId": "hokidraw",
