@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "updatedAt": 1798013105762,
+  "updatedAt": 1798026506209,
   "memories": [
+    {
+      "id": "hokidraw_14176_1798026491199",
+      "marketId": "hokidraw",
+      "createdAt": 1798026491199,
+      "latestPeriod": "14176",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 546,
+      "filterLabel": "Semua Data (546 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "summaryText": "Data HokiDraw 546 baris menunjukkan sebaran stabil dengan rasio ganjil genap seimbang dan evaluasi backtest konsisten mendekati standar acak.",
+      "observationNotes": "Rasio Ganjil Genap berada di angka 50.2% berbanding 49.8%. | Rumus Mistik Lama mencatat akurasi historis tertinggi sebesar 11.6%. | Evaluasi 3 periode terbaru menunjukkan pergerakan angka yang masih dalam batas acak wajar.",
+      "backtestNote": "3 periode baru | Pantauan [0,1,3,4]: muncul 5\/12 digit (41.7% vs ekspektasi 40.0% — sesuai ekspektasi acak)",
+      "source": "local"
+    },
+    {
+      "id": "hokidraw_14173_1798013196173",
+      "marketId": "hokidraw",
+      "createdAt": 1798013196173,
+      "latestPeriod": "14173",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 543,
+      "filterLabel": "Semua Data (543 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "summaryText": "Data HokiDraw 543 baris menunjukkan sebaran stabil dengan rasio ganjil genap seimbang dan evaluasi backtest konsisten mendekati standar acak.",
+      "observationNotes": "Rasio ganjil genap sangat seimbang di kisaran 50 persen berbanding 49 persen. | Rumus Mistik Lama mencatatkan kecocokan historis tertinggi sebesar 11.6 persen. | Perubahan tren dari periode sebelumnya menunjukkan pergeseran pada digit ekor.",
+      "backtestNote": "",
+      "source": "local"
+    },
     {
       "id": "hokidraw_14173_1798013091759",
       "marketId": "hokidraw",
