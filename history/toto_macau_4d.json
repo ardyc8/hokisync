@@ -1,9 +1,1385 @@
 {
   "version": 1,
   "marketId": "toto_macau_4d",
-  "updatedAt": 1798038738469,
-  "totalRecords": 579,
+  "updatedAt": 1798038831148,
+  "totalRecords": 787,
   "records": [
+    {
+      "period": "30Nov-2300",
+      "dateTime": "30 Nov 23:00",
+      "dateOnly": "30 Nov",
+      "timeOnly": "23:00",
+      "number": "4932",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "30Nov-2200",
+      "dateTime": "30 Nov 22:00",
+      "dateOnly": "30 Nov",
+      "timeOnly": "22:00",
+      "number": "6438",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "30Nov-1900",
+      "dateTime": "30 Nov 19:00",
+      "dateOnly": "30 Nov",
+      "timeOnly": "19:00",
+      "number": "0502",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "30Nov-1600",
+      "dateTime": "30 Nov 16:00",
+      "dateOnly": "30 Nov",
+      "timeOnly": "16:00",
+      "number": "5125",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "30Nov-1300",
+      "dateTime": "30 Nov 13:00",
+      "dateOnly": "30 Nov",
+      "timeOnly": "13:00",
+      "number": "7495",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "30Nov-0001",
+      "dateTime": "30 Nov 00:01",
+      "dateOnly": "30 Nov",
+      "timeOnly": "00:01",
+      "number": "8088",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "29Nov-2300",
+      "dateTime": "29 Nov 23:00",
+      "dateOnly": "29 Nov",
+      "timeOnly": "23:00",
+      "number": "1251",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "29Nov-2200",
+      "dateTime": "29 Nov 22:00",
+      "dateOnly": "29 Nov",
+      "timeOnly": "22:00",
+      "number": "1099",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "29Nov-1900",
+      "dateTime": "29 Nov 19:00",
+      "dateOnly": "29 Nov",
+      "timeOnly": "19:00",
+      "number": "3522",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "29Nov-1600",
+      "dateTime": "29 Nov 16:00",
+      "dateOnly": "29 Nov",
+      "timeOnly": "16:00",
+      "number": "2320",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "29Nov-1300",
+      "dateTime": "29 Nov 13:00",
+      "dateOnly": "29 Nov",
+      "timeOnly": "13:00",
+      "number": "6106",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "29Nov-0001",
+      "dateTime": "29 Nov 00:01",
+      "dateOnly": "29 Nov",
+      "timeOnly": "00:01",
+      "number": "2263",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "28Nov-2300",
+      "dateTime": "28 Nov 23:00",
+      "dateOnly": "28 Nov",
+      "timeOnly": "23:00",
+      "number": "8719",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "28Nov-2200",
+      "dateTime": "28 Nov 22:00",
+      "dateOnly": "28 Nov",
+      "timeOnly": "22:00",
+      "number": "5670",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "28Nov-1900",
+      "dateTime": "28 Nov 19:00",
+      "dateOnly": "28 Nov",
+      "timeOnly": "19:00",
+      "number": "4712",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "28Nov-1600",
+      "dateTime": "28 Nov 16:00",
+      "dateOnly": "28 Nov",
+      "timeOnly": "16:00",
+      "number": "4555",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "28Nov-1300",
+      "dateTime": "28 Nov 13:00",
+      "dateOnly": "28 Nov",
+      "timeOnly": "13:00",
+      "number": "1820",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "28Nov-0001",
+      "dateTime": "28 Nov 00:01",
+      "dateOnly": "28 Nov",
+      "timeOnly": "00:01",
+      "number": "3008",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "27Nov-2300",
+      "dateTime": "27 Nov 23:00",
+      "dateOnly": "27 Nov",
+      "timeOnly": "23:00",
+      "number": "0378",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "27Nov-2200",
+      "dateTime": "27 Nov 22:00",
+      "dateOnly": "27 Nov",
+      "timeOnly": "22:00",
+      "number": "4501",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "27Nov-1900",
+      "dateTime": "27 Nov 19:00",
+      "dateOnly": "27 Nov",
+      "timeOnly": "19:00",
+      "number": "8071",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "27Nov-1600",
+      "dateTime": "27 Nov 16:00",
+      "dateOnly": "27 Nov",
+      "timeOnly": "16:00",
+      "number": "2614",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "27Nov-1300",
+      "dateTime": "27 Nov 13:00",
+      "dateOnly": "27 Nov",
+      "timeOnly": "13:00",
+      "number": "7434",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "27Nov-0001",
+      "dateTime": "27 Nov 00:01",
+      "dateOnly": "27 Nov",
+      "timeOnly": "00:01",
+      "number": "3930",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "26Nov-2300",
+      "dateTime": "26 Nov 23:00",
+      "dateOnly": "26 Nov",
+      "timeOnly": "23:00",
+      "number": "5112",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "26Nov-2200",
+      "dateTime": "26 Nov 22:00",
+      "dateOnly": "26 Nov",
+      "timeOnly": "22:00",
+      "number": "0716",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "26Nov-1900",
+      "dateTime": "26 Nov 19:00",
+      "dateOnly": "26 Nov",
+      "timeOnly": "19:00",
+      "number": "2766",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "26Nov-1600",
+      "dateTime": "26 Nov 16:00",
+      "dateOnly": "26 Nov",
+      "timeOnly": "16:00",
+      "number": "4407",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "26Nov-1300",
+      "dateTime": "26 Nov 13:00",
+      "dateOnly": "26 Nov",
+      "timeOnly": "13:00",
+      "number": "8367",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "26Nov-0001",
+      "dateTime": "26 Nov 00:01",
+      "dateOnly": "26 Nov",
+      "timeOnly": "00:01",
+      "number": "5243",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "25Nov-2300",
+      "dateTime": "25 Nov 23:00",
+      "dateOnly": "25 Nov",
+      "timeOnly": "23:00",
+      "number": "4442",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "25Nov-2200",
+      "dateTime": "25 Nov 22:00",
+      "dateOnly": "25 Nov",
+      "timeOnly": "22:00",
+      "number": "1828",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "25Nov-1900",
+      "dateTime": "25 Nov 19:00",
+      "dateOnly": "25 Nov",
+      "timeOnly": "19:00",
+      "number": "7509",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "25Nov-1600",
+      "dateTime": "25 Nov 16:00",
+      "dateOnly": "25 Nov",
+      "timeOnly": "16:00",
+      "number": "7937",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "25Nov-1300",
+      "dateTime": "25 Nov 13:00",
+      "dateOnly": "25 Nov",
+      "timeOnly": "13:00",
+      "number": "1811",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "25Nov-0001",
+      "dateTime": "25 Nov 00:01",
+      "dateOnly": "25 Nov",
+      "timeOnly": "00:01",
+      "number": "8397",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "24Nov-2300",
+      "dateTime": "24 Nov 23:00",
+      "dateOnly": "24 Nov",
+      "timeOnly": "23:00",
+      "number": "9215",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "24Nov-2200",
+      "dateTime": "24 Nov 22:00",
+      "dateOnly": "24 Nov",
+      "timeOnly": "22:00",
+      "number": "9064",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "24Nov-1900",
+      "dateTime": "24 Nov 19:00",
+      "dateOnly": "24 Nov",
+      "timeOnly": "19:00",
+      "number": "5144",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "24Nov-1600",
+      "dateTime": "24 Nov 16:00",
+      "dateOnly": "24 Nov",
+      "timeOnly": "16:00",
+      "number": "6477",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "24Nov-1300",
+      "dateTime": "24 Nov 13:00",
+      "dateOnly": "24 Nov",
+      "timeOnly": "13:00",
+      "number": "1204",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "24Nov-0001",
+      "dateTime": "24 Nov 00:01",
+      "dateOnly": "24 Nov",
+      "timeOnly": "00:01",
+      "number": "7989",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "23Nov-2300",
+      "dateTime": "23 Nov 23:00",
+      "dateOnly": "23 Nov",
+      "timeOnly": "23:00",
+      "number": "8175",
+      "createdAt": 1798038827047
+    },
+    {
+      "period": "23Nov-2200",
+      "dateTime": "23 Nov 22:00",
+      "dateOnly": "23 Nov",
+      "timeOnly": "22:00",
+      "number": "5236",
+      "createdAt": 1798038827047
+    },
+    {
+      "period": "23Nov-1900",
+      "dateTime": "23 Nov 19:00",
+      "dateOnly": "23 Nov",
+      "timeOnly": "19:00",
+      "number": "2233",
+      "createdAt": 1798038827047
+    },
+    {
+      "period": "23Dec-1900",
+      "dateTime": "23 Dec 19:00",
+      "dateOnly": "23 Dec",
+      "timeOnly": "19:00",
+      "number": "9844",
+      "createdAt": 1798038827035
+    },
+    {
+      "period": "23Nov-1600",
+      "dateTime": "23 Nov 16:00",
+      "dateOnly": "23 Nov",
+      "timeOnly": "16:00",
+      "number": "0687",
+      "createdAt": 1798038827047
+    },
+    {
+      "period": "23Dec-1600",
+      "dateTime": "23 Dec 16:00",
+      "dateOnly": "23 Dec",
+      "timeOnly": "16:00",
+      "number": "2932",
+      "createdAt": 1798038827035
+    },
+    {
+      "period": "23Nov-1300",
+      "dateTime": "23 Nov 13:00",
+      "dateOnly": "23 Nov",
+      "timeOnly": "13:00",
+      "number": "0849",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "23Dec-1300",
+      "dateTime": "23 Dec 13:00",
+      "dateOnly": "23 Dec",
+      "timeOnly": "13:00",
+      "number": "2890",
+      "createdAt": 1798038827035
+    },
+    {
+      "period": "23Nov-0001",
+      "dateTime": "23 Nov 00:01",
+      "dateOnly": "23 Nov",
+      "timeOnly": "00:01",
+      "number": "7529",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "23Dec-0001",
+      "dateTime": "23 Dec 00:01",
+      "dateOnly": "23 Dec",
+      "timeOnly": "00:01",
+      "number": "3230",
+      "createdAt": 1798038827035
+    },
+    {
+      "period": "22Dec-2300",
+      "dateTime": "22 Dec 23:00",
+      "dateOnly": "22 Dec",
+      "timeOnly": "23:00",
+      "number": "6910",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "22Dec-2200",
+      "dateTime": "22 Dec 22:00",
+      "dateOnly": "22 Dec",
+      "timeOnly": "22:00",
+      "number": "6743",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "22Dec-1900",
+      "dateTime": "22 Dec 19:00",
+      "dateOnly": "22 Dec",
+      "timeOnly": "19:00",
+      "number": "1770",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "22Dec-1600",
+      "dateTime": "22 Dec 16:00",
+      "dateOnly": "22 Dec",
+      "timeOnly": "16:00",
+      "number": "0179",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "22Dec-1300",
+      "dateTime": "22 Dec 13:00",
+      "dateOnly": "22 Dec",
+      "timeOnly": "13:00",
+      "number": "9706",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "22Dec-0001",
+      "dateTime": "22 Dec 00:01",
+      "dateOnly": "22 Dec",
+      "timeOnly": "00:01",
+      "number": "7041",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "20Dec-2300",
+      "dateTime": "20 Dec 23:00",
+      "dateOnly": "20 Dec",
+      "timeOnly": "23:00",
+      "number": "5648",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "20Dec-2200",
+      "dateTime": "20 Dec 22:00",
+      "dateOnly": "20 Dec",
+      "timeOnly": "22:00",
+      "number": "2099",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "20Dec-1900",
+      "dateTime": "20 Dec 19:00",
+      "dateOnly": "20 Dec",
+      "timeOnly": "19:00",
+      "number": "8695",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "20Dec-1600",
+      "dateTime": "20 Dec 16:00",
+      "dateOnly": "20 Dec",
+      "timeOnly": "16:00",
+      "number": "0752",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "20Dec-1300",
+      "dateTime": "20 Dec 13:00",
+      "dateOnly": "20 Dec",
+      "timeOnly": "13:00",
+      "number": "6876",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "20Dec-0001",
+      "dateTime": "20 Dec 00:01",
+      "dateOnly": "20 Dec",
+      "timeOnly": "00:01",
+      "number": "9261",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "19Dec-2300",
+      "dateTime": "19 Dec 23:00",
+      "dateOnly": "19 Dec",
+      "timeOnly": "23:00",
+      "number": "0828",
+      "createdAt": 1798038827037
+    },
+    {
+      "period": "19Dec-2200",
+      "dateTime": "19 Dec 22:00",
+      "dateOnly": "19 Dec",
+      "timeOnly": "22:00",
+      "number": "1055",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "19Dec-1900",
+      "dateTime": "19 Dec 19:00",
+      "dateOnly": "19 Dec",
+      "timeOnly": "19:00",
+      "number": "3010",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "19Dec-1600",
+      "dateTime": "19 Dec 16:00",
+      "dateOnly": "19 Dec",
+      "timeOnly": "16:00",
+      "number": "7932",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "19Dec-1300",
+      "dateTime": "19 Dec 13:00",
+      "dateOnly": "19 Dec",
+      "timeOnly": "13:00",
+      "number": "4083",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "19Dec-0001",
+      "dateTime": "19 Dec 00:01",
+      "dateOnly": "19 Dec",
+      "timeOnly": "00:01",
+      "number": "7394",
+      "createdAt": 1798038827036
+    },
+    {
+      "period": "18Dec-2300",
+      "dateTime": "18 Dec 23:00",
+      "dateOnly": "18 Dec",
+      "timeOnly": "23:00",
+      "number": "3954",
+      "createdAt": 1798038827038
+    },
+    {
+      "period": "18Dec-2200",
+      "dateTime": "18 Dec 22:00",
+      "dateOnly": "18 Dec",
+      "timeOnly": "22:00",
+      "number": "9932",
+      "createdAt": 1798038827037
+    },
+    {
+      "period": "18Dec-1900",
+      "dateTime": "18 Dec 19:00",
+      "dateOnly": "18 Dec",
+      "timeOnly": "19:00",
+      "number": "7787",
+      "createdAt": 1798038827037
+    },
+    {
+      "period": "18Dec-1600",
+      "dateTime": "18 Dec 16:00",
+      "dateOnly": "18 Dec",
+      "timeOnly": "16:00",
+      "number": "6587",
+      "createdAt": 1798038827037
+    },
+    {
+      "period": "18Dec-1300",
+      "dateTime": "18 Dec 13:00",
+      "dateOnly": "18 Dec",
+      "timeOnly": "13:00",
+      "number": "7634",
+      "createdAt": 1798038827037
+    },
+    {
+      "period": "18Dec-0001",
+      "dateTime": "18 Dec 00:01",
+      "dateOnly": "18 Dec",
+      "timeOnly": "00:01",
+      "number": "8057",
+      "createdAt": 1798038827037
+    },
+    {
+      "period": "17Dec-2300",
+      "dateTime": "17 Dec 23:00",
+      "dateOnly": "17 Dec",
+      "timeOnly": "23:00",
+      "number": "6115",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "17Dec-2200",
+      "dateTime": "17 Dec 22:00",
+      "dateOnly": "17 Dec",
+      "timeOnly": "22:00",
+      "number": "5694",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "17Dec-1900",
+      "dateTime": "17 Dec 19:00",
+      "dateOnly": "17 Dec",
+      "timeOnly": "19:00",
+      "number": "7529",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "17Dec-1600",
+      "dateTime": "17 Dec 16:00",
+      "dateOnly": "17 Dec",
+      "timeOnly": "16:00",
+      "number": "9240",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "17Dec-1300",
+      "dateTime": "17 Dec 13:00",
+      "dateOnly": "17 Dec",
+      "timeOnly": "13:00",
+      "number": "6660",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "17Dec-0001",
+      "dateTime": "17 Dec 00:01",
+      "dateOnly": "17 Dec",
+      "timeOnly": "00:01",
+      "number": "2931",
+      "createdAt": 1798038827040
+    },
+    {
+      "period": "16Dec-2300",
+      "dateTime": "16 Dec 23:00",
+      "dateOnly": "16 Dec",
+      "timeOnly": "23:00",
+      "number": "4221",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "16Dec-2200",
+      "dateTime": "16 Dec 22:00",
+      "dateOnly": "16 Dec",
+      "timeOnly": "22:00",
+      "number": "0447",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "16Dec-1900",
+      "dateTime": "16 Dec 19:00",
+      "dateOnly": "16 Dec",
+      "timeOnly": "19:00",
+      "number": "0849",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "16Dec-1600",
+      "dateTime": "16 Dec 16:00",
+      "dateOnly": "16 Dec",
+      "timeOnly": "16:00",
+      "number": "0064",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "16Dec-1300",
+      "dateTime": "16 Dec 13:00",
+      "dateOnly": "16 Dec",
+      "timeOnly": "13:00",
+      "number": "3236",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "16Dec-0001",
+      "dateTime": "16 Dec 00:01",
+      "dateOnly": "16 Dec",
+      "timeOnly": "00:01",
+      "number": "8510",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "15Dec-2300",
+      "dateTime": "15 Dec 23:00",
+      "dateOnly": "15 Dec",
+      "timeOnly": "23:00",
+      "number": "0319",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "15Dec-2200",
+      "dateTime": "15 Dec 22:00",
+      "dateOnly": "15 Dec",
+      "timeOnly": "22:00",
+      "number": "7299",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "15Dec-1900",
+      "dateTime": "15 Dec 19:00",
+      "dateOnly": "15 Dec",
+      "timeOnly": "19:00",
+      "number": "0776",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "15Dec-1600",
+      "dateTime": "15 Dec 16:00",
+      "dateOnly": "15 Dec",
+      "timeOnly": "16:00",
+      "number": "7788",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "15Dec-1300",
+      "dateTime": "15 Dec 13:00",
+      "dateOnly": "15 Dec",
+      "timeOnly": "13:00",
+      "number": "0038",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "15Dec-0001",
+      "dateTime": "15 Dec 00:01",
+      "dateOnly": "15 Dec",
+      "timeOnly": "00:01",
+      "number": "7444",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "14Dec-2300",
+      "dateTime": "14 Dec 23:00",
+      "dateOnly": "14 Dec",
+      "timeOnly": "23:00",
+      "number": "6956",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "14Dec-2200",
+      "dateTime": "14 Dec 22:00",
+      "dateOnly": "14 Dec",
+      "timeOnly": "22:00",
+      "number": "9250",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "14Dec-1900",
+      "dateTime": "14 Dec 19:00",
+      "dateOnly": "14 Dec",
+      "timeOnly": "19:00",
+      "number": "9621",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "14Dec-1600",
+      "dateTime": "14 Dec 16:00",
+      "dateOnly": "14 Dec",
+      "timeOnly": "16:00",
+      "number": "5695",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "14Dec-1300",
+      "dateTime": "14 Dec 13:00",
+      "dateOnly": "14 Dec",
+      "timeOnly": "13:00",
+      "number": "1783",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "14Dec-0001",
+      "dateTime": "14 Dec 00:01",
+      "dateOnly": "14 Dec",
+      "timeOnly": "00:01",
+      "number": "3962",
+      "createdAt": 1798038827041
+    },
+    {
+      "period": "13Dec-2300",
+      "dateTime": "13 Dec 23:00",
+      "dateOnly": "13 Dec",
+      "timeOnly": "23:00",
+      "number": "7252",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "13Dec-2200",
+      "dateTime": "13 Dec 22:00",
+      "dateOnly": "13 Dec",
+      "timeOnly": "22:00",
+      "number": "8072",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "13Dec-1900",
+      "dateTime": "13 Dec 19:00",
+      "dateOnly": "13 Dec",
+      "timeOnly": "19:00",
+      "number": "3463",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "13Dec-1600",
+      "dateTime": "13 Dec 16:00",
+      "dateOnly": "13 Dec",
+      "timeOnly": "16:00",
+      "number": "6358",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "13Dec-1300",
+      "dateTime": "13 Dec 13:00",
+      "dateOnly": "13 Dec",
+      "timeOnly": "13:00",
+      "number": "9062",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "13Dec-0001",
+      "dateTime": "13 Dec 00:01",
+      "dateOnly": "13 Dec",
+      "timeOnly": "00:01",
+      "number": "4475",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "12Dec-2300",
+      "dateTime": "12 Dec 23:00",
+      "dateOnly": "12 Dec",
+      "timeOnly": "23:00",
+      "number": "1882",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "12Dec-2200",
+      "dateTime": "12 Dec 22:00",
+      "dateOnly": "12 Dec",
+      "timeOnly": "22:00",
+      "number": "8823",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "12Dec-1900",
+      "dateTime": "12 Dec 19:00",
+      "dateOnly": "12 Dec",
+      "timeOnly": "19:00",
+      "number": "6601",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "12Dec-1600",
+      "dateTime": "12 Dec 16:00",
+      "dateOnly": "12 Dec",
+      "timeOnly": "16:00",
+      "number": "9906",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "12Dec-1300",
+      "dateTime": "12 Dec 13:00",
+      "dateOnly": "12 Dec",
+      "timeOnly": "13:00",
+      "number": "0034",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "12Dec-0001",
+      "dateTime": "12 Dec 00:01",
+      "dateOnly": "12 Dec",
+      "timeOnly": "00:01",
+      "number": "3624",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "11Dec-2300",
+      "dateTime": "11 Dec 23:00",
+      "dateOnly": "11 Dec",
+      "timeOnly": "23:00",
+      "number": "9688",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "11Dec-2200",
+      "dateTime": "11 Dec 22:00",
+      "dateOnly": "11 Dec",
+      "timeOnly": "22:00",
+      "number": "2748",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "11Dec-1900",
+      "dateTime": "11 Dec 19:00",
+      "dateOnly": "11 Dec",
+      "timeOnly": "19:00",
+      "number": "0117",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "11Dec-1600",
+      "dateTime": "11 Dec 16:00",
+      "dateOnly": "11 Dec",
+      "timeOnly": "16:00",
+      "number": "0139",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "11Dec-1300",
+      "dateTime": "11 Dec 13:00",
+      "dateOnly": "11 Dec",
+      "timeOnly": "13:00",
+      "number": "5620",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "11Dec-0001",
+      "dateTime": "11 Dec 00:01",
+      "dateOnly": "11 Dec",
+      "timeOnly": "00:01",
+      "number": "9733",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "10Dec-2300",
+      "dateTime": "10 Dec 23:00",
+      "dateOnly": "10 Dec",
+      "timeOnly": "23:00",
+      "number": "9364",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "10Dec-2200",
+      "dateTime": "10 Dec 22:00",
+      "dateOnly": "10 Dec",
+      "timeOnly": "22:00",
+      "number": "6380",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "10Dec-1900",
+      "dateTime": "10 Dec 19:00",
+      "dateOnly": "10 Dec",
+      "timeOnly": "19:00",
+      "number": "7997",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "10Dec-1600",
+      "dateTime": "10 Dec 16:00",
+      "dateOnly": "10 Dec",
+      "timeOnly": "16:00",
+      "number": "8990",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "10Dec-1300",
+      "dateTime": "10 Dec 13:00",
+      "dateOnly": "10 Dec",
+      "timeOnly": "13:00",
+      "number": "4326",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "10Dec-0001",
+      "dateTime": "10 Dec 00:01",
+      "dateOnly": "10 Dec",
+      "timeOnly": "00:01",
+      "number": "4108",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "09Dec-2300",
+      "dateTime": "09 Dec 23:00",
+      "dateOnly": "09 Dec",
+      "timeOnly": "23:00",
+      "number": "9802",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "09Dec-2200",
+      "dateTime": "09 Dec 22:00",
+      "dateOnly": "09 Dec",
+      "timeOnly": "22:00",
+      "number": "0009",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "09Dec-1900",
+      "dateTime": "09 Dec 19:00",
+      "dateOnly": "09 Dec",
+      "timeOnly": "19:00",
+      "number": "9534",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "09Dec-1600",
+      "dateTime": "09 Dec 16:00",
+      "dateOnly": "09 Dec",
+      "timeOnly": "16:00",
+      "number": "9888",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "09Dec-1300",
+      "dateTime": "09 Dec 13:00",
+      "dateOnly": "09 Dec",
+      "timeOnly": "13:00",
+      "number": "1471",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "09Dec-0001",
+      "dateTime": "09 Dec 00:01",
+      "dateOnly": "09 Dec",
+      "timeOnly": "00:01",
+      "number": "8817",
+      "createdAt": 1798038827042
+    },
+    {
+      "period": "08Dec-2300",
+      "dateTime": "08 Dec 23:00",
+      "dateOnly": "08 Dec",
+      "timeOnly": "23:00",
+      "number": "1376",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "08Dec-2200",
+      "dateTime": "08 Dec 22:00",
+      "dateOnly": "08 Dec",
+      "timeOnly": "22:00",
+      "number": "3342",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "08Dec-1900",
+      "dateTime": "08 Dec 19:00",
+      "dateOnly": "08 Dec",
+      "timeOnly": "19:00",
+      "number": "8657",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "08Dec-1600",
+      "dateTime": "08 Dec 16:00",
+      "dateOnly": "08 Dec",
+      "timeOnly": "16:00",
+      "number": "5630",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "08Dec-1300",
+      "dateTime": "08 Dec 13:00",
+      "dateOnly": "08 Dec",
+      "timeOnly": "13:00",
+      "number": "7371",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "08Dec-0001",
+      "dateTime": "08 Dec 00:01",
+      "dateOnly": "08 Dec",
+      "timeOnly": "00:01",
+      "number": "3994",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "07Dec-2300",
+      "dateTime": "07 Dec 23:00",
+      "dateOnly": "07 Dec",
+      "timeOnly": "23:00",
+      "number": "0957",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "07Dec-2200",
+      "dateTime": "07 Dec 22:00",
+      "dateOnly": "07 Dec",
+      "timeOnly": "22:00",
+      "number": "7957",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "07Dec-1900",
+      "dateTime": "07 Dec 19:00",
+      "dateOnly": "07 Dec",
+      "timeOnly": "19:00",
+      "number": "7998",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "07Dec-1600",
+      "dateTime": "07 Dec 16:00",
+      "dateOnly": "07 Dec",
+      "timeOnly": "16:00",
+      "number": "3069",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "07Dec-1300",
+      "dateTime": "07 Dec 13:00",
+      "dateOnly": "07 Dec",
+      "timeOnly": "13:00",
+      "number": "5181",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "07Dec-0001",
+      "dateTime": "07 Dec 00:01",
+      "dateOnly": "07 Dec",
+      "timeOnly": "00:01",
+      "number": "4662",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "06Dec-2300",
+      "dateTime": "06 Dec 23:00",
+      "dateOnly": "06 Dec",
+      "timeOnly": "23:00",
+      "number": "5337",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "06Dec-2200",
+      "dateTime": "06 Dec 22:00",
+      "dateOnly": "06 Dec",
+      "timeOnly": "22:00",
+      "number": "6921",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "06Dec-1900",
+      "dateTime": "06 Dec 19:00",
+      "dateOnly": "06 Dec",
+      "timeOnly": "19:00",
+      "number": "7487",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "06Dec-1600",
+      "dateTime": "06 Dec 16:00",
+      "dateOnly": "06 Dec",
+      "timeOnly": "16:00",
+      "number": "8548",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "06Dec-1300",
+      "dateTime": "06 Dec 13:00",
+      "dateOnly": "06 Dec",
+      "timeOnly": "13:00",
+      "number": "1894",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "06Dec-0001",
+      "dateTime": "06 Dec 00:01",
+      "dateOnly": "06 Dec",
+      "timeOnly": "00:01",
+      "number": "4454",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "05Dec-2300",
+      "dateTime": "05 Dec 23:00",
+      "dateOnly": "05 Dec",
+      "timeOnly": "23:00",
+      "number": "3694",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "05Dec-2200",
+      "dateTime": "05 Dec 22:00",
+      "dateOnly": "05 Dec",
+      "timeOnly": "22:00",
+      "number": "0507",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "05Dec-1900",
+      "dateTime": "05 Dec 19:00",
+      "dateOnly": "05 Dec",
+      "timeOnly": "19:00",
+      "number": "9912",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "05Dec-1600",
+      "dateTime": "05 Dec 16:00",
+      "dateOnly": "05 Dec",
+      "timeOnly": "16:00",
+      "number": "1466",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "05Dec-1300",
+      "dateTime": "05 Dec 13:00",
+      "dateOnly": "05 Dec",
+      "timeOnly": "13:00",
+      "number": "0974",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "05Dec-0001",
+      "dateTime": "05 Dec 00:01",
+      "dateOnly": "05 Dec",
+      "timeOnly": "00:01",
+      "number": "4070",
+      "createdAt": 1798038827043
+    },
+    {
+      "period": "04Dec-2300",
+      "dateTime": "04 Dec 23:00",
+      "dateOnly": "04 Dec",
+      "timeOnly": "23:00",
+      "number": "6481",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "04Dec-2200",
+      "dateTime": "04 Dec 22:00",
+      "dateOnly": "04 Dec",
+      "timeOnly": "22:00",
+      "number": "3594",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "04Dec-1900",
+      "dateTime": "04 Dec 19:00",
+      "dateOnly": "04 Dec",
+      "timeOnly": "19:00",
+      "number": "9697",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "04Dec-1600",
+      "dateTime": "04 Dec 16:00",
+      "dateOnly": "04 Dec",
+      "timeOnly": "16:00",
+      "number": "9970",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "04Dec-1300",
+      "dateTime": "04 Dec 13:00",
+      "dateOnly": "04 Dec",
+      "timeOnly": "13:00",
+      "number": "5693",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "04Dec-0001",
+      "dateTime": "04 Dec 00:01",
+      "dateOnly": "04 Dec",
+      "timeOnly": "00:01",
+      "number": "3875",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "03Dec-2300",
+      "dateTime": "03 Dec 23:00",
+      "dateOnly": "03 Dec",
+      "timeOnly": "23:00",
+      "number": "5944",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "03Dec-2200",
+      "dateTime": "03 Dec 22:00",
+      "dateOnly": "03 Dec",
+      "timeOnly": "22:00",
+      "number": "5942",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "03Dec-1900",
+      "dateTime": "03 Dec 19:00",
+      "dateOnly": "03 Dec",
+      "timeOnly": "19:00",
+      "number": "9230",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "03Dec-1600",
+      "dateTime": "03 Dec 16:00",
+      "dateOnly": "03 Dec",
+      "timeOnly": "16:00",
+      "number": "5324",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "03Dec-1300",
+      "dateTime": "03 Dec 13:00",
+      "dateOnly": "03 Dec",
+      "timeOnly": "13:00",
+      "number": "3309",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "03Dec-0001",
+      "dateTime": "03 Dec 00:01",
+      "dateOnly": "03 Dec",
+      "timeOnly": "00:01",
+      "number": "2307",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "02Dec-2300",
+      "dateTime": "02 Dec 23:00",
+      "dateOnly": "02 Dec",
+      "timeOnly": "23:00",
+      "number": "4027",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "02Dec-2200",
+      "dateTime": "02 Dec 22:00",
+      "dateOnly": "02 Dec",
+      "timeOnly": "22:00",
+      "number": "4572",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "02Dec-1900",
+      "dateTime": "02 Dec 19:00",
+      "dateOnly": "02 Dec",
+      "timeOnly": "19:00",
+      "number": "1202",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "02Dec-1600",
+      "dateTime": "02 Dec 16:00",
+      "dateOnly": "02 Dec",
+      "timeOnly": "16:00",
+      "number": "2048",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "02Dec-1300",
+      "dateTime": "02 Dec 13:00",
+      "dateOnly": "02 Dec",
+      "timeOnly": "13:00",
+      "number": "4647",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "02Dec-0001",
+      "dateTime": "02 Dec 00:01",
+      "dateOnly": "02 Dec",
+      "timeOnly": "00:01",
+      "number": "3657",
+      "createdAt": 1798038827044
+    },
     {
       "period": "14179",
       "dateTime": "Wednesday, 23 December 2026 at 21:00 PM",
@@ -4397,12 +5773,76 @@
       "createdAt": 1798034261065
     },
     {
+      "period": "01Dec-2300",
+      "dateTime": "01 Dec 23:00",
+      "dateOnly": "01 Dec",
+      "timeOnly": "23:00",
+      "number": "1422",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "01Dec-2200",
+      "dateTime": "01 Dec 22:00",
+      "dateOnly": "01 Dec",
+      "timeOnly": "22:00",
+      "number": "3728",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "01Dec-1900",
+      "dateTime": "01 Dec 19:00",
+      "dateOnly": "01 Dec",
+      "timeOnly": "19:00",
+      "number": "4524",
+      "createdAt": 1798038827045
+    },
+    {
+      "period": "01Dec-1600",
+      "dateTime": "01 Dec 16:00",
+      "dateOnly": "01 Dec",
+      "timeOnly": "16:00",
+      "number": "7117",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "01Dec-1300",
+      "dateTime": "01 Dec 13:00",
+      "dateOnly": "01 Dec",
+      "timeOnly": "13:00",
+      "number": "3300",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "01Dec-0001",
+      "dateTime": "01 Dec 00:01",
+      "dateOnly": "01 Dec",
+      "timeOnly": "00:01",
+      "number": "2596",
+      "createdAt": 1798038827044
+    },
+    {
+      "period": "30Nov-Tanggal",
+      "dateTime": "30 Nov",
+      "dateOnly": "30 Nov",
+      "timeOnly": "-",
+      "number": "30",
+      "createdAt": 1798038827045
+    },
+    {
       "period": "30 Nov",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "4932",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "29Nov-Tanggal",
+      "dateTime": "29 Nov",
+      "dateOnly": "29 Nov",
+      "timeOnly": "-",
+      "number": "29",
+      "createdAt": 1798038827045
     },
     {
       "period": "29 Nov",
@@ -4413,12 +5853,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "28Nov-Tanggal",
+      "dateTime": "28 Nov",
+      "dateOnly": "28 Nov",
+      "timeOnly": "-",
+      "number": "28",
+      "createdAt": 1798038827045
+    },
+    {
       "period": "28 Nov",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "8719",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "27Nov-Tanggal",
+      "dateTime": "27 Nov",
+      "dateOnly": "27 Nov",
+      "timeOnly": "-",
+      "number": "27",
+      "createdAt": 1798038827045
     },
     {
       "period": "27 Nov",
@@ -4429,12 +5885,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "26Nov-Tanggal",
+      "dateTime": "26 Nov",
+      "dateOnly": "26 Nov",
+      "timeOnly": "-",
+      "number": "26",
+      "createdAt": 1798038827046
+    },
+    {
       "period": "26 Nov",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "5112",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "25Nov-Tanggal",
+      "dateTime": "25 Nov",
+      "dateOnly": "25 Nov",
+      "timeOnly": "-",
+      "number": "25",
+      "createdAt": 1798038827046
     },
     {
       "period": "25 Nov",
@@ -4445,12 +5917,36 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "24Nov-Tanggal",
+      "dateTime": "24 Nov",
+      "dateOnly": "24 Nov",
+      "timeOnly": "-",
+      "number": "24",
+      "createdAt": 1798038827046
+    },
+    {
       "period": "24 Nov",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "9215",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "23Nov-Tanggal",
+      "dateTime": "23 Nov",
+      "dateOnly": "23 Nov",
+      "timeOnly": "-",
+      "number": "23",
+      "createdAt": 1798038827046
+    },
+    {
+      "period": "23Dec-Tanggal",
+      "dateTime": "23 Dec",
+      "dateOnly": "23 Dec",
+      "timeOnly": "-",
+      "number": "23",
+      "createdAt": 1798038827035
     },
     {
       "period": "23 Nov",
@@ -4469,12 +5965,28 @@
       "createdAt": 1798038734301
     },
     {
+      "period": "22Dec-Tanggal",
+      "dateTime": "22 Dec",
+      "dateOnly": "22 Dec",
+      "timeOnly": "-",
+      "number": "22",
+      "createdAt": 1798038827036
+    },
+    {
       "period": "22 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "6910",
       "createdAt": 1798038734301
+    },
+    {
+      "period": "20Dec-Tanggal",
+      "dateTime": "20 Dec",
+      "dateOnly": "20 Dec",
+      "timeOnly": "-",
+      "number": "20",
+      "createdAt": 1798038827036
     },
     {
       "period": "20 Dec",
@@ -4485,12 +5997,28 @@
       "createdAt": 1798038734301
     },
     {
+      "period": "19Dec-Tanggal",
+      "dateTime": "19 Dec",
+      "dateOnly": "19 Dec",
+      "timeOnly": "-",
+      "number": "19",
+      "createdAt": 1798038827036
+    },
+    {
       "period": "19 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "0828",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "18Dec-Tanggal",
+      "dateTime": "18 Dec",
+      "dateOnly": "18 Dec",
+      "timeOnly": "-",
+      "number": "18",
+      "createdAt": 1798038827037
     },
     {
       "period": "18 Dec",
@@ -4501,12 +6029,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "17Dec-Tanggal",
+      "dateTime": "17 Dec",
+      "dateOnly": "17 Dec",
+      "timeOnly": "-",
+      "number": "17",
+      "createdAt": 1798038827040
+    },
+    {
       "period": "17 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "6115",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "16Dec-Tanggal",
+      "dateTime": "16 Dec",
+      "dateOnly": "16 Dec",
+      "timeOnly": "-",
+      "number": "16",
+      "createdAt": 1798038827041
     },
     {
       "period": "16 Dec",
@@ -4517,12 +6061,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "15Dec-Tanggal",
+      "dateTime": "15 Dec",
+      "dateOnly": "15 Dec",
+      "timeOnly": "-",
+      "number": "15",
+      "createdAt": 1798038827041
+    },
+    {
       "period": "15 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "0319",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "14Dec-Tanggal",
+      "dateTime": "14 Dec",
+      "dateOnly": "14 Dec",
+      "timeOnly": "-",
+      "number": "14",
+      "createdAt": 1798038827041
     },
     {
       "period": "14 Dec",
@@ -4533,12 +6093,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "13Dec-Tanggal",
+      "dateTime": "13 Dec",
+      "dateOnly": "13 Dec",
+      "timeOnly": "-",
+      "number": "13",
+      "createdAt": 1798038827042
+    },
+    {
       "period": "13 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "7252",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "12Dec-Tanggal",
+      "dateTime": "12 Dec",
+      "dateOnly": "12 Dec",
+      "timeOnly": "-",
+      "number": "12",
+      "createdAt": 1798038827042
     },
     {
       "period": "12 Dec",
@@ -4549,12 +6125,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "11Dec-Tanggal",
+      "dateTime": "11 Dec",
+      "dateOnly": "11 Dec",
+      "timeOnly": "-",
+      "number": "11",
+      "createdAt": 1798038827042
+    },
+    {
       "period": "11 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "9688",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "10Dec-Tanggal",
+      "dateTime": "10 Dec",
+      "dateOnly": "10 Dec",
+      "timeOnly": "-",
+      "number": "10",
+      "createdAt": 1798038827042
     },
     {
       "period": "10 Dec",
@@ -4565,12 +6157,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "09Dec-Tanggal",
+      "dateTime": "09 Dec",
+      "dateOnly": "09 Dec",
+      "timeOnly": "-",
+      "number": "09",
+      "createdAt": 1798038827042
+    },
+    {
       "period": "09 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "9802",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "08Dec-Tanggal",
+      "dateTime": "08 Dec",
+      "dateOnly": "08 Dec",
+      "timeOnly": "-",
+      "number": "08",
+      "createdAt": 1798038827043
     },
     {
       "period": "08 Dec",
@@ -4581,12 +6189,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "07Dec-Tanggal",
+      "dateTime": "07 Dec",
+      "dateOnly": "07 Dec",
+      "timeOnly": "-",
+      "number": "07",
+      "createdAt": 1798038827043
+    },
+    {
       "period": "07 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "0957",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "06Dec-Tanggal",
+      "dateTime": "06 Dec",
+      "dateOnly": "06 Dec",
+      "timeOnly": "-",
+      "number": "06",
+      "createdAt": 1798038827043
     },
     {
       "period": "06 Dec",
@@ -4597,12 +6221,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "05Dec-Tanggal",
+      "dateTime": "05 Dec",
+      "dateOnly": "05 Dec",
+      "timeOnly": "-",
+      "number": "05",
+      "createdAt": 1798038827043
+    },
+    {
       "period": "05 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "3694",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "04Dec-Tanggal",
+      "dateTime": "04 Dec",
+      "dateOnly": "04 Dec",
+      "timeOnly": "-",
+      "number": "04",
+      "createdAt": 1798038827044
     },
     {
       "period": "04 Dec",
@@ -4613,6 +6253,14 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "03Dec-Tanggal",
+      "dateTime": "03 Dec",
+      "dateOnly": "03 Dec",
+      "timeOnly": "-",
+      "number": "03",
+      "createdAt": 1798038827044
+    },
+    {
       "period": "03 Dec",
       "dateTime": "-",
       "dateOnly": "-",
@@ -4621,12 +6269,28 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "02Dec-Tanggal",
+      "dateTime": "02 Dec",
+      "dateOnly": "02 Dec",
+      "timeOnly": "-",
+      "number": "02",
+      "createdAt": 1798038827044
+    },
+    {
       "period": "02 Dec",
       "dateTime": "-",
       "dateOnly": "-",
       "timeOnly": "-",
       "number": "4027",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "01Dec-Tanggal",
+      "dateTime": "01 Dec",
+      "dateOnly": "01 Dec",
+      "timeOnly": "-",
+      "number": "01",
+      "createdAt": 1798038827044
     },
     {
       "period": "01 Dec",
