@@ -1,6 +1,12 @@
 {
   "version": 1,
-  "updatedAt": 1798013073714,
+  "updatedAt": 1798013182556,
   "systemPrompts": [],
-  "userPrompts": []
+  "userPrompts": [
+    {
+      "id": "usr_custom_1798013179474",
+      "title": "default",
+      "body": "Buatkan 1 set kombinasi 6 digit (5 digit unik + 1 digit twin\/dobel) sebagai bahan analisis statistik dari data filter aktif, dengan aturan:\n1. Komposisi sumber digit: ~50% dari angka sering (hot\/dominan), ~40% dari angka jarang (cold\/jeda lama), dan ~10% dari kandidat twin.\n2. Untuk menentukan 1 digit twin, cek digit yang paling sering\/baru muncul kembar, lalu bandingkan turunannya menggunakan:\n   - Mistik Baru (sesuai tabel rumus aktif, contoh 1 <-> 7) atau Mistik Lama jika historisnya lebih sering cocok,\n   - Geser +1 atau -1 (mod 10, contoh: 1+1=2, 1-1=0, 2-1=1, 0-1=9).\n3. Tulis di jawabanKhusus dengan format ringkas:\n   - 5 digit unik terpilih + asal kategorinya (sering\/jarang)\n   - 1 digit twin terpilih + alasan turunannya (twin asli \/ mistik \/ +1 \/ -1)\n   - Susunan akhir 6 digit (misal: X X X X T T)\n   - Evaluasi singkat dari backtrack dan memori sebelumnya.\nTetap sebutkan bahwa ini hanya pemetaan statistik historis, bukan jaminan hasil pasti."
+    }
+  ]
 }
