@@ -1,9 +1,73 @@
 {
   "version": 1,
   "marketId": "hokidraw",
-  "updatedAt": 1798052546481,
-  "totalRecords": 554,
+  "updatedAt": 1798083869717,
+  "totalRecords": 562,
   "records": [
+    {
+      "period": "14192",
+      "dateTime": "Thursday, 24 December 2026 at 10:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "10:00 AM",
+      "number": "22419",
+      "createdAt": 1798083865480
+    },
+    {
+      "period": "14191",
+      "dateTime": "Thursday, 24 December 2026 at 09:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "09:00 AM",
+      "number": "42826",
+      "createdAt": 1798083865480
+    },
+    {
+      "period": "14190",
+      "dateTime": "Thursday, 24 December 2026 at 08:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "08:00 AM",
+      "number": "76632",
+      "createdAt": 1798083865480
+    },
+    {
+      "period": "14189",
+      "dateTime": "Thursday, 24 December 2026 at 07:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "07:00 AM",
+      "number": "17729",
+      "createdAt": 1798083865480
+    },
+    {
+      "period": "14188",
+      "dateTime": "Thursday, 24 December 2026 at 06:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "06:00 AM",
+      "number": "79545",
+      "createdAt": 1798083865481
+    },
+    {
+      "period": "14187",
+      "dateTime": "Thursday, 24 December 2026 at 05:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "05:00 AM",
+      "number": "71335",
+      "createdAt": 1798083865481
+    },
+    {
+      "period": "14186",
+      "dateTime": "Thursday, 24 December 2026 at 04:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "04:00 AM",
+      "number": "01316",
+      "createdAt": 1798083865481
+    },
+    {
+      "period": "14185",
+      "dateTime": "Thursday, 24 December 2026 at 03:00 AM",
+      "dateOnly": "Thursday, 24 December 2026 at",
+      "timeOnly": "03:00 AM",
+      "number": "15258",
+      "createdAt": 1798083865481
+    },
     {
       "period": "14184",
       "dateTime": "Thursday, 24 December 2026 at 02:00 AM",
