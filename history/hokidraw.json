@@ -1,9 +1,113 @@
 {
   "version": 1,
   "marketId": "hokidraw",
-  "updatedAt": 1798128502634,
-  "totalRecords": 575,
+  "updatedAt": 1798176850051,
+  "totalRecords": 588,
   "records": [
+    {
+      "period": "14218",
+      "dateTime": "Friday, 25 December 2026 at 12:00 PM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "12:00 PM",
+      "number": "34943",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14217",
+      "dateTime": "Friday, 25 December 2026 at 11:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "11:00 AM",
+      "number": "63892",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14216",
+      "dateTime": "Friday, 25 December 2026 at 10:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "10:00 AM",
+      "number": "97210",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14215",
+      "dateTime": "Friday, 25 December 2026 at 09:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "09:00 AM",
+      "number": "00436",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14214",
+      "dateTime": "Friday, 25 December 2026 at 08:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "08:00 AM",
+      "number": "31623",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14213",
+      "dateTime": "Friday, 25 December 2026 at 07:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "07:00 AM",
+      "number": "43525",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14212",
+      "dateTime": "Friday, 25 December 2026 at 06:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "06:00 AM",
+      "number": "21534",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14211",
+      "dateTime": "Friday, 25 December 2026 at 05:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "05:00 AM",
+      "number": "01107",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14210",
+      "dateTime": "Friday, 25 December 2026 at 04:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "04:00 AM",
+      "number": "81374",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14209",
+      "dateTime": "Friday, 25 December 2026 at 03:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "03:00 AM",
+      "number": "73329",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14208",
+      "dateTime": "Friday, 25 December 2026 at 02:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "02:00 AM",
+      "number": "93143",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14207",
+      "dateTime": "Friday, 25 December 2026 at 01:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "01:00 AM",
+      "number": "31028",
+      "createdAt": 1798176845627
+    },
+    {
+      "period": "14206",
+      "dateTime": "Friday, 25 December 2026 at 00:00 AM",
+      "dateOnly": "Friday, 25 December 2026 at",
+      "timeOnly": "00:00 AM",
+      "number": "89461",
+      "createdAt": 1798176845628
+    },
     {
       "period": "14205",
       "dateTime": "Thursday, 24 December 2026 at 23:00 PM",
