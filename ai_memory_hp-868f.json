@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798275061950,
+  "updatedAt": 1798281553498,
   "memories": [
+    {
+      "id": "hokidraw_14247_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798281543049,
+      "latestPeriod": "14247",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 138,
+      "filterLabel": "Mingguan: 21 Des – 27 Des 26 (138 baris)",
+      "watchedDigits": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        9
+      ],
+      "summaryText": "Analisis HokiDraw memperlihatkan sebaran stabil berkat Chi-Square 12.49, di mana paket BBFS sebelumnya mencatat akurasi tinggi pada periode 14246 namun mengalami koreksi deviasi pada periode 14247.",
+      "observationNotes": "Evaluasi BBFS sebelumnya [0,2,3,4,5,8] sukses penuh pada periode 14246 tetapi meleset sebagian pada periode 14247. | Rumus Mistik Lama mencatat rekor kecocokan tertinggi sebesar 15.3% pada posisi ekor. | Digit 2 mengalami jeda ekstrem hingga 19 periode dibandi",
+      "backtestNote": "Saran AI lalu [0,2,3,4,5,8] (diuji 2 draw baru): cocok 6\/8 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 023569",
+        "Cadangan 7D: 0235697",
+        "Twin Pantauan: 55",
+        "Paket Kombinasi: 035692"
+      ]
+    },
     {
       "id": "hokidraw_14245_4d_p0",
       "marketId": "hokidraw",
