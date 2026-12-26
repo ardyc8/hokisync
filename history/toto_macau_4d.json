@@ -1,8 +1,8 @@
 {
   "version": 1,
   "marketId": "toto_macau_4d",
-  "updatedAt": 1798038831148,
-  "totalRecords": 787,
+  "updatedAt": 1798319280749,
+  "totalRecords": 812,
   "records": [
     {
       "period": "30Nov-2300",
@@ -189,12 +189,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "27Dec-0001",
+      "dateTime": "27 Dec 00:01",
+      "dateOnly": "27 Dec",
+      "timeOnly": "00:01",
+      "number": "2831",
+      "createdAt": 1798319276655
+    },
+    {
       "period": "27Nov-0001",
       "dateTime": "27 Nov 00:01",
       "dateOnly": "27 Nov",
       "timeOnly": "00:01",
       "number": "3930",
       "createdAt": 1798038827045
+    },
+    {
+      "period": "26Dec-2300",
+      "dateTime": "26 Dec 23:00",
+      "dateOnly": "26 Dec",
+      "timeOnly": "23:00",
+      "number": "9698",
+      "createdAt": 1798319276656
     },
     {
       "period": "26Nov-2300",
@@ -205,12 +221,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "26Dec-2200",
+      "dateTime": "26 Dec 22:00",
+      "dateOnly": "26 Dec",
+      "timeOnly": "22:00",
+      "number": "9072",
+      "createdAt": 1798319276655
+    },
+    {
       "period": "26Nov-2200",
       "dateTime": "26 Nov 22:00",
       "dateOnly": "26 Nov",
       "timeOnly": "22:00",
       "number": "0716",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "26Dec-1900",
+      "dateTime": "26 Dec 19:00",
+      "dateOnly": "26 Dec",
+      "timeOnly": "19:00",
+      "number": "3170",
+      "createdAt": 1798319276655
     },
     {
       "period": "26Nov-1900",
@@ -221,12 +253,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "26Dec-1600",
+      "dateTime": "26 Dec 16:00",
+      "dateOnly": "26 Dec",
+      "timeOnly": "16:00",
+      "number": "6712",
+      "createdAt": 1798319276655
+    },
+    {
       "period": "26Nov-1600",
       "dateTime": "26 Nov 16:00",
       "dateOnly": "26 Nov",
       "timeOnly": "16:00",
       "number": "4407",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "26Dec-1300",
+      "dateTime": "26 Dec 13:00",
+      "dateOnly": "26 Dec",
+      "timeOnly": "13:00",
+      "number": "9420",
+      "createdAt": 1798319276655
     },
     {
       "period": "26Nov-1300",
@@ -237,12 +285,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "26Dec-0001",
+      "dateTime": "26 Dec 00:01",
+      "dateOnly": "26 Dec",
+      "timeOnly": "00:01",
+      "number": "4052",
+      "createdAt": 1798319276655
+    },
+    {
       "period": "26Nov-0001",
       "dateTime": "26 Nov 00:01",
       "dateOnly": "26 Nov",
       "timeOnly": "00:01",
       "number": "5243",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "25Dec-2300",
+      "dateTime": "25 Dec 23:00",
+      "dateOnly": "25 Dec",
+      "timeOnly": "23:00",
+      "number": "6513",
+      "createdAt": 1798319276656
     },
     {
       "period": "25Nov-2300",
@@ -253,12 +317,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "25Dec-2200",
+      "dateTime": "25 Dec 22:00",
+      "dateOnly": "25 Dec",
+      "timeOnly": "22:00",
+      "number": "7480",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "25Nov-2200",
       "dateTime": "25 Nov 22:00",
       "dateOnly": "25 Nov",
       "timeOnly": "22:00",
       "number": "1828",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "25Dec-1900",
+      "dateTime": "25 Dec 19:00",
+      "dateOnly": "25 Dec",
+      "timeOnly": "19:00",
+      "number": "4837",
+      "createdAt": 1798319276656
     },
     {
       "period": "25Nov-1900",
@@ -269,12 +349,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "25Dec-1600",
+      "dateTime": "25 Dec 16:00",
+      "dateOnly": "25 Dec",
+      "timeOnly": "16:00",
+      "number": "8655",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "25Nov-1600",
       "dateTime": "25 Nov 16:00",
       "dateOnly": "25 Nov",
       "timeOnly": "16:00",
       "number": "7937",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "25Dec-1300",
+      "dateTime": "25 Dec 13:00",
+      "dateOnly": "25 Dec",
+      "timeOnly": "13:00",
+      "number": "5095",
+      "createdAt": 1798319276656
     },
     {
       "period": "25Nov-1300",
@@ -285,12 +381,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "25Dec-0001",
+      "dateTime": "25 Dec 00:01",
+      "dateOnly": "25 Dec",
+      "timeOnly": "00:01",
+      "number": "2662",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "25Nov-0001",
       "dateTime": "25 Nov 00:01",
       "dateOnly": "25 Nov",
       "timeOnly": "00:01",
       "number": "8397",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "24Dec-2300",
+      "dateTime": "24 Dec 23:00",
+      "dateOnly": "24 Dec",
+      "timeOnly": "23:00",
+      "number": "2560",
+      "createdAt": 1798319276656
     },
     {
       "period": "24Nov-2300",
@@ -301,12 +413,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "24Dec-2200",
+      "dateTime": "24 Dec 22:00",
+      "dateOnly": "24 Dec",
+      "timeOnly": "22:00",
+      "number": "6921",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "24Nov-2200",
       "dateTime": "24 Nov 22:00",
       "dateOnly": "24 Nov",
       "timeOnly": "22:00",
       "number": "9064",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "24Dec-1900",
+      "dateTime": "24 Dec 19:00",
+      "dateOnly": "24 Dec",
+      "timeOnly": "19:00",
+      "number": "8913",
+      "createdAt": 1798319276656
     },
     {
       "period": "24Nov-1900",
@@ -317,12 +445,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "24Dec-1600",
+      "dateTime": "24 Dec 16:00",
+      "dateOnly": "24 Dec",
+      "timeOnly": "16:00",
+      "number": "3827",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "24Nov-1600",
       "dateTime": "24 Nov 16:00",
       "dateOnly": "24 Nov",
       "timeOnly": "16:00",
       "number": "6477",
       "createdAt": 1798038827046
+    },
+    {
+      "period": "24Dec-1300",
+      "dateTime": "24 Dec 13:00",
+      "dateOnly": "24 Dec",
+      "timeOnly": "13:00",
+      "number": "7045",
+      "createdAt": 1798319276656
     },
     {
       "period": "24Nov-1300",
@@ -333,6 +477,14 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "24Dec-0001",
+      "dateTime": "24 Dec 00:01",
+      "dateOnly": "24 Dec",
+      "timeOnly": "00:01",
+      "number": "1821",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "24Nov-0001",
       "dateTime": "24 Nov 00:01",
       "dateOnly": "24 Nov",
@@ -341,12 +493,28 @@
       "createdAt": 1798038827046
     },
     {
+      "period": "23Dec-2300",
+      "dateTime": "23 Dec 23:00",
+      "dateOnly": "23 Dec",
+      "timeOnly": "23:00",
+      "number": "7266",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "23Nov-2300",
       "dateTime": "23 Nov 23:00",
       "dateOnly": "23 Nov",
       "timeOnly": "23:00",
       "number": "8175",
       "createdAt": 1798038827047
+    },
+    {
+      "period": "23Dec-2200",
+      "dateTime": "23 Dec 22:00",
+      "dateOnly": "23 Dec",
+      "timeOnly": "22:00",
+      "number": "3552",
+      "createdAt": 1798319276656
     },
     {
       "period": "23Nov-2200",
@@ -5869,6 +6037,14 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "27Dec-Tanggal",
+      "dateTime": "27 Dec",
+      "dateOnly": "27 Dec",
+      "timeOnly": "-",
+      "number": "27",
+      "createdAt": 1798319276655
+    },
+    {
       "period": "27Nov-Tanggal",
       "dateTime": "27 Nov",
       "dateOnly": "27 Nov",
@@ -5883,6 +6059,14 @@
       "timeOnly": "-",
       "number": "0378",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "26Dec-Tanggal",
+      "dateTime": "26 Dec",
+      "dateOnly": "26 Dec",
+      "timeOnly": "-",
+      "number": "26",
+      "createdAt": 1798319276655
     },
     {
       "period": "26Nov-Tanggal",
@@ -5901,6 +6085,14 @@
       "createdAt": 1798038734302
     },
     {
+      "period": "25Dec-Tanggal",
+      "dateTime": "25 Dec",
+      "dateOnly": "25 Dec",
+      "timeOnly": "-",
+      "number": "25",
+      "createdAt": 1798319276656
+    },
+    {
       "period": "25Nov-Tanggal",
       "dateTime": "25 Nov",
       "dateOnly": "25 Nov",
@@ -5915,6 +6107,14 @@
       "timeOnly": "-",
       "number": "4442",
       "createdAt": 1798038734302
+    },
+    {
+      "period": "24Dec-Tanggal",
+      "dateTime": "24 Dec",
+      "dateOnly": "24 Dec",
+      "timeOnly": "-",
+      "number": "24",
+      "createdAt": 1798319276656
     },
     {
       "period": "24Nov-Tanggal",
