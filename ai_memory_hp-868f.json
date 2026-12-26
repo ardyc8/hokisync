@@ -1,34 +1,34 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798281553498,
+  "updatedAt": 1798281662065,
   "memories": [
     {
       "id": "hokidraw_14247_4d_p0",
       "marketId": "hokidraw",
-      "createdAt": 1798281543049,
+      "createdAt": 1798281651861,
       "latestPeriod": "14247",
       "digitsMode": 4,
       "positionIndex": 0,
-      "sampleCount": 138,
-      "filterLabel": "Mingguan: 21 Des – 27 Des 26 (138 baris)",
+      "sampleCount": 49,
+      "filterLabel": "Rentang 48 Jam Terakhir (49 baris)",
       "watchedDigits": [
-        0,
+        1,
         2,
         3,
         5,
-        6,
+        7,
         9
       ],
-      "summaryText": "Analisis HokiDraw memperlihatkan sebaran stabil berkat Chi-Square 12.49, di mana paket BBFS sebelumnya mencatat akurasi tinggi pada periode 14246 namun mengalami koreksi deviasi pada periode 14247.",
-      "observationNotes": "Evaluasi BBFS sebelumnya [0,2,3,4,5,8] sukses penuh pada periode 14246 tetapi meleset sebagian pada periode 14247. | Rumus Mistik Lama mencatat rekor kecocokan tertinggi sebesar 15.3% pada posisi ekor. | Digit 2 mengalami jeda ekstrem hingga 19 periode dibandi",
-      "backtestNote": "Saran AI lalu [0,2,3,4,5,8] (diuji 2 draw baru): cocok 6\/8 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "summaryText": "Analisis HokiDraw dalam 48 jam terakhir menunjukkan distribusi sebaran stabil dengan Chi-Square 8.49, di mana digit 3 dan 1 mendominasi frekuensi kemunculan sedangkan digit 8 dan 6 relatif jarang.",
+      "observationNotes": "Rumus Taysen memimpin akurasi historis posisi ekor dengan capaian 18.8% dari total transisi. | Digit 2 mengalami jeda panjang mencapai 19 periode dibanding rata-rata normal 4.6. | Pola aktif utama nomor 1 menunjukkan dominasi sum sedang dengan kecenderungan ga",
+      "backtestNote": "",
       "source": "local",
       "trackedCombos": [
-        "BBFS 6D: 023569",
-        "Cadangan 7D: 0235697",
-        "Twin Pantauan: 55",
-        "Paket Kombinasi: 035692"
+        "BBFS 6D: 123579",
+        "BBFS Cadangan: 012357",
+        "Twin Pendukung: 55",
+        "Pola 4D Aktif: 3159"
       ]
     },
     {
