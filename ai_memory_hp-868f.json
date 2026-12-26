@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798319145471,
+  "updatedAt": 1798323029269,
   "memories": [
+    {
+      "id": "hokidraw_14259_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798323019691,
+      "latestPeriod": "14259",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 629,
+      "filterLabel": "Semua Data (629 baris)",
+      "watchedDigits": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "summaryText": "Analisis HokiDraw pada 629 baris menunjukkan distribusi stabil acak normal dengan dominasi jangka pendek pada digit 9, 3, 5, dan 0. Evaluasi paket BBFS sebelumnya mencatat akurasi sempurna 4\/4 digit pada period 14259.",
+      "observationNotes": "Evaluasi BBFS sebelumnya berhasil memasukkan 4\/4 digit pada period 14259 dengan posisi ekor tepat pada angka 3. | Rasio ganjil genap dan besar kecil pada sampel 629 baris tetap berada dalam batas kewarasan statistik normal. | Digit jeda panjang seperti 5 mulai",
+      "backtestNote": "Saran AI lalu [0,3,4,5,8,9] (diuji 1 draw baru): cocok 4\/4 digit (100.0% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 134589",
+        "BBFS 5D: 13589",
+        "Cadangan Twin: 33 atau 88",
+        "Paket 2D Kuat: 39, 58, 93"
+      ]
+    },
     {
       "id": "hokidraw_14258_4d_p0",
       "marketId": "hokidraw",
@@ -659,7 +687,8 @@
         "135805 (twin 5)",
         "25455 (twin 5)",
         "01522 (twin 2)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14192_1798083893168",
