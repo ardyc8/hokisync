@@ -2,9 +2,24 @@
   "version": 1,
   "scope": "brain_inbox",
   "deviceId": "hp-868f",
-  "updatedAt": 1798273291890,
-  "contentHash": "d01b36a6a7ac31efb44f1036",
+  "updatedAt": 1798273390534,
+  "contentHash": "2b0ec2e3c9a8a2fde88c7aca",
   "coreLessons": [
+    {
+      "id": "les_master_hokidraw_4_UMUM_distribusistabilac",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "title": "Distribusi Stabil Acak Normal",
+      "content": "Data historis di atas 500 baris menunjukkan sebaran 4D yang stabil dengan rasio ganjil-genap berimbang sesuai standar acak normal.",
+      "category": "UMUM",
+      "confidenceScore": 95,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798273305897,
+      "updatedAt": 1798273305897,
+      "source": "ai_consolidated"
+    },
     {
       "id": "les_ai_1798273248095_0",
       "marketId": "hokidraw",
@@ -63,6 +78,66 @@
       "isActive": true,
       "createdAt": 1798052591909,
       "updatedAt": 1798052591913,
+      "source": "ai_consolidated"
+    },
+    {
+      "id": "les_master_hokidraw_4_KOREKSI_mitigasioverfittin",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "title": "Mitigasi Overfitting Sampel Kecil",
+      "content": "Pengujian pada sampel data di bawah 50 baris sering memicu anomali distorsi sehingga wajib dihindari untuk acuan model utama.",
+      "category": "KOREKSI",
+      "confidenceScore": 90,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798273305897,
+      "updatedAt": 1798273305897,
+      "source": "ai_consolidated"
+    },
+    {
+      "id": "les_master_hokidraw_4_UMUM_dominasitrendigitj",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "title": "Dominasi Tren Digit Jangka Pendek",
+      "content": "Analisis berkala mengonfirmasi kemunculan kuat pada klaster digit tertentu seperti 1, 3, dan 4 dalam pergeseran tren jangka pendek.",
+      "category": "UMUM",
+      "confidenceScore": 90,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798273305897,
+      "updatedAt": 1798273305897,
+      "source": "ai_consolidated"
+    },
+    {
+      "id": "les_master_hokidraw_4_UMUM_skalasampelmatang",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "title": "Skala Sampel Matang",
+      "content": "Ukuran basis data historis telah berkembang secara bertahap dan mencapai konsistensi penuh di atas 500 baris data.",
+      "category": "UMUM",
+      "confidenceScore": 90,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798273305897,
+      "updatedAt": 1798273305897,
+      "source": "ai_consolidated"
+    },
+    {
+      "id": "les_master_hokidraw_4_UMUM_backtestkonsisten",
+      "marketId": "hokidraw",
+      "digitsMode": 4,
+      "title": "Backtest Konsisten",
+      "content": "Hasil evaluasi backtest historis berjalan stabil mendekati standar acak normal tanpa anomali struktural signifikan.",
+      "category": "UMUM",
+      "confidenceScore": 90,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798273305897,
+      "updatedAt": 1798273305897,
       "source": "ai_consolidated"
     },
     {
@@ -156,171 +231,6 @@
       "source": "ai_consolidated"
     },
     {
-      "id": "les_ai_1798052591909_4",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Skala Sampel",
-      "content": "Ukuran basis data historis berkembang secara bertahap dari skala kecil hingga mencapai konsistensi di atas 500 baris data.",
-      "category": "UMUM",
-      "confidenceScore": 90,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798052591909,
-      "updatedAt": 1798052591933,
-      "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798052591909_1",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Backtest Konsisten",
-      "content": "Hasil evaluasi backtest historis konsisten mendekati standar acak norm tanpa anomali struktural yang signifikan.",
-      "category": "UMUM",
-      "confidenceScore": 90,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798052591909,
-      "updatedAt": 1798052591924,
-      "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798273248095_5",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Fluktuasi Akurasi Pantauan",
-      "content": "Backtest jangka pendek menunjukkan variasi tingkat kecocokan digit dari 25% hingga 100%, menegaskan perlunya validasi multi-periode.",
-      "category": "UMUM",
-      "confidenceScore": 85,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798273248095,
-      "updatedAt": 1798273248121,
-      "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798273248095_2",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Pola Twin Terdistribusi",
-      "content": "Karakter digit kembar (twin) sering muncul sebagai elemen penguat pada paket BBFS 5D dan 6D dengan preferensi angka spesifik.",
-      "category": "TWIN",
-      "confidenceScore": 85,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798273248095,
-      "updatedAt": 1798273248111,
-      "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798225400173_3",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Fluktuasi Pantauan Digit",
-      "content": "Akurasi pantauan digit pada 10 draw terbaru menunjukkan fluktuasi stabil di sekitar kisaran 47.5 persen.",
-      "category": "KOREKSI",
-      "confidenceScore": 85,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798225400173,
-      "updatedAt": 1798262966078,
-      "source": "auto_ai"
-    },
-    {
-      "id": "les_ai_1798052591909_2",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Fluktuasi Pantauan Digit",
-      "content": "Kelompok pantauan digit tertentu menunjukkan fluktuasi kemunculan antara di bawah hingga di atas ekspektasi acak 40.0%.",
-      "category": "KOREKSI",
-      "confidenceScore": 85,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798052591909,
-      "updatedAt": 1798052591927,
-      "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798273248095_3",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Efektivitas Rumus Mistik Lama",
-      "content": "Penggunaan rumus turunan seperti Mistik Lama terbukti konsisten memandu akurasi susunan paket angka dibanding metode acak murni.",
-      "category": "RUMUS",
-      "confidenceScore": 80,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798273248095,
-      "updatedAt": 1798273248115,
-      "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798225400173_4",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Pergeseran Tren Seimbang",
-      "content": "Terdapat catatan historis pergeseran dari dominasi digit genap kecil menuju sebaran angka yang lebih seimbang.",
-      "category": "KOREKSI",
-      "confidenceScore": 80,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798225400173,
-      "updatedAt": 1798225400192,
-      "source": "auto_ai"
-    },
-    {
-      "id": "les_ai_1798052591909_3",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Pergeseran Tren",
-      "content": "Terdapat catatan historis pergeseran dari dominasi digit genap kecil menuju sebaran angka yang lebih seimbang.",
-      "category": "KOREKSI",
-      "confidenceScore": 80,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798052591909,
-      "updatedAt": 1798052591930,
-      "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798108642734_3",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Akurasi Pantauan Digit",
-      "content": "Evaluasi menunjukkan digit 3 dan 1 tetap stabil sebagai jangkar utama analisis BBFS.",
-      "category": "TREN",
-      "confidenceScore": 70,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798108642734,
-      "updatedAt": 1798225398783,
-      "source": "auto_ai"
-    },
-    {
-      "id": "les_auto_1798262966078_1",
-      "marketId": "hokidraw",
-      "digitsMode": 4,
-      "title": "Tren Jangka Pendek",
-      "content": "Kelompok digit 5, 0, 3, dan 6 mendominasi performa jangka pendek di 20 draw terakhir.",
-      "category": "TREN",
-      "confidenceScore": 65,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798262966078,
-      "updatedAt": 1798262966096,
-      "source": "auto_ai"
-    },
-    {
       "id": "les_1798054761582",
       "marketId": "hokidraw",
       "digitsMode": 0,
@@ -368,7 +278,7 @@
       "evalHits": 2,
       "evalTrials": 2,
       "confidenceScore": 68,
-      "updatedAt": 1798273051123
+      "updatedAt": 1798273302844
     },
     {
       "id": "pat_hokidraw_4d_N-K-T0-S",
@@ -386,7 +296,7 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798273047631
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_N-B-T1-T",
@@ -404,7 +314,7 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798267619776
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_G-K-T0-R",
@@ -422,7 +332,7 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798254219528
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_G-K-T0-T",
@@ -440,7 +350,7 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798095837193
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_G-K-T1-R",
@@ -458,7 +368,7 @@
       "evalHits": 1,
       "evalTrials": 2,
       "confidenceScore": 55,
-      "updatedAt": 1798254030960
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_G-B-T1-T",
@@ -476,7 +386,7 @@
       "evalHits": 1,
       "evalTrials": 2,
       "confidenceScore": 55,
-      "updatedAt": 1798267622640
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_N-K-T0-R",
@@ -494,7 +404,7 @@
       "evalHits": 0,
       "evalTrials": 0,
       "confidenceScore": 52,
-      "updatedAt": 1798254030957
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_N-B-T1-S",
@@ -512,7 +422,7 @@
       "evalHits": 0,
       "evalTrials": 0,
       "confidenceScore": 52,
-      "updatedAt": 1798273047637
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_N-B-T0-T",
@@ -530,7 +440,7 @@
       "evalHits": 0,
       "evalTrials": 0,
       "confidenceScore": 52,
-      "updatedAt": 1798262920810
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_G-K-T0-S",
@@ -548,7 +458,7 @@
       "evalHits": 0,
       "evalTrials": 1,
       "confidenceScore": 47,
-      "updatedAt": 1798273256274
+      "updatedAt": 1798273384950
     },
     {
       "id": "pat_hokidraw_4d_G-B-T1-S",
@@ -566,7 +476,7 @@
       "evalHits": 0,
       "evalTrials": 1,
       "confidenceScore": 47,
-      "updatedAt": 1798273256276
+      "updatedAt": 1798273384952
     },
     {
       "id": "pat_hokidraw_4d_G-B-T0-T",
@@ -584,7 +494,7 @@
       "evalHits": 0,
       "evalTrials": 1,
       "confidenceScore": 47,
-      "updatedAt": 1798267619779
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_N-K-T1-R",
@@ -602,7 +512,7 @@
       "evalHits": 0,
       "evalTrials": 2,
       "confidenceScore": 42,
-      "updatedAt": 1798273047634
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_N-B-T0-S",
@@ -620,7 +530,7 @@
       "evalHits": 0,
       "evalTrials": 2,
       "confidenceScore": 42,
-      "updatedAt": 1798273256279
+      "updatedAt": 1798273384955
     },
     {
       "id": "pat_hokidraw_4d_G-K-T1-S",
@@ -638,7 +548,7 @@
       "evalHits": 0,
       "evalTrials": 2,
       "confidenceScore": 42,
-      "updatedAt": 1798225224757
+      "updatedAt": 1798273302845
     },
     {
       "id": "pat_hokidraw_4d_G-B-T0-S",
@@ -656,7 +566,7 @@
       "evalHits": 0,
       "evalTrials": 3,
       "confidenceScore": 37,
-      "updatedAt": 1798273256265
+      "updatedAt": 1798273384941
     }
   ]
 }
