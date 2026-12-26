@@ -2,8 +2,8 @@
   "version": 1,
   "scope": "brain_inbox",
   "deviceId": "hp-868f",
-  "updatedAt": 1798273390534,
-  "contentHash": "2b0ec2e3c9a8a2fde88c7aca",
+  "updatedAt": 1798274963541,
+  "contentHash": "16a139d84351ff07e0aaa8b2",
   "coreLessons": [
     {
       "id": "les_master_hokidraw_4_UMUM_distribusistabilac",
@@ -278,7 +278,11 @@
       "evalHits": 2,
       "evalTrials": 2,
       "confidenceScore": 68,
-      "updatedAt": 1798273302844
+      "updatedAt": 1798273302844,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_N-K-T0-S",
@@ -296,7 +300,11 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_N-B-T1-T",
@@ -314,7 +322,11 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-K-T0-R",
@@ -332,7 +344,11 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-K-T0-T",
@@ -350,7 +366,11 @@
       "evalHits": 1,
       "evalTrials": 1,
       "confidenceScore": 60,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-K-T1-R",
@@ -368,7 +388,11 @@
       "evalHits": 1,
       "evalTrials": 2,
       "confidenceScore": 55,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-B-T1-T",
@@ -386,7 +410,11 @@
       "evalHits": 1,
       "evalTrials": 2,
       "confidenceScore": 55,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_N-K-T0-R",
@@ -404,7 +432,11 @@
       "evalHits": 0,
       "evalTrials": 0,
       "confidenceScore": 52,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_N-B-T1-S",
@@ -422,7 +454,11 @@
       "evalHits": 0,
       "evalTrials": 0,
       "confidenceScore": 52,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_N-B-T0-T",
@@ -440,7 +476,11 @@
       "evalHits": 0,
       "evalTrials": 0,
       "confidenceScore": 52,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-K-T0-S",
@@ -458,7 +498,11 @@
       "evalHits": 0,
       "evalTrials": 1,
       "confidenceScore": 47,
-      "updatedAt": 1798273384950
+      "updatedAt": 1798274960755,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-B-T1-S",
@@ -476,7 +520,11 @@
       "evalHits": 0,
       "evalTrials": 1,
       "confidenceScore": 47,
-      "updatedAt": 1798273384952
+      "updatedAt": 1798274960758,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-B-T0-T",
@@ -494,7 +542,11 @@
       "evalHits": 0,
       "evalTrials": 1,
       "confidenceScore": 47,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_N-K-T1-R",
@@ -512,7 +564,11 @@
       "evalHits": 0,
       "evalTrials": 2,
       "confidenceScore": 42,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_N-B-T0-S",
@@ -530,7 +586,11 @@
       "evalHits": 0,
       "evalTrials": 2,
       "confidenceScore": 42,
-      "updatedAt": 1798273384955
+      "updatedAt": 1798274960760,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-K-T1-S",
@@ -548,7 +608,11 @@
       "evalHits": 0,
       "evalTrials": 2,
       "confidenceScore": 42,
-      "updatedAt": 1798273302845
+      "updatedAt": 1798273302845,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     },
     {
       "id": "pat_hokidraw_4d_G-B-T0-S",
@@ -566,7 +630,11 @@
       "evalHits": 0,
       "evalTrials": 3,
       "confidenceScore": 37,
-      "updatedAt": 1798273384941
+      "updatedAt": 1798274960747,
+      "recentResults": "",
+      "consecutiveMisses": 0,
+      "lifecycleStatus": "AKTIF",
+      "statusNote": ""
     }
   ]
 }
