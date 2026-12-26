@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798310887013,
+  "updatedAt": 1798319145471,
   "memories": [
+    {
+      "id": "hokidraw_14258_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798319135973,
+      "latestPeriod": "14258",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 628,
+      "filterLabel": "Semua Data (628 baris)",
+      "watchedDigits": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "summaryText": "Analisis HokiDraw pada 628 baris menunjukkan distribusi stabil acak normal dengan dominasi jangka pendek pada digit 0, 5, 9, dan 3. Evaluasi 3 draw terbaru memperlihatkan akurasi paket BBFS sebelumnya mencapai tingkat tangkapan rata-rata di kisaran 50 persen dengan kemunculan twi",
+      "observationNotes": "Distribusi sampel 628 baris konsisten dan valid untuk acuan pemodelan statistik jangka panjang. | Jeda terlama dipegang oleh digit 5 dengan jeda 20 periode dari rata-rata historis 9.1. | Pola siklus aktif menunjukkan kecocokan kuat pada struktur Ganjil Besar T",
+      "backtestNote": "Saran AI lalu [0,3,4,5,8,9] (diuji 3 draw baru): cocok 6\/12 digit (50.0% vs acak 60.0% — di bawah rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 034589",
+        "Twin Kandidat 9: 0345899",
+        "Cadangan 7D: 0345689",
+        "Pola Aktif G-B-T: 3459"
+      ]
+    },
     {
       "id": "hokidraw_14255_4d_p0",
       "marketId": "hokidraw",
@@ -657,7 +685,8 @@
         "103422 (twin 2)",
         "582199 (twin 9)",
         "043788 (twin 8)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14184_1798054669464",
