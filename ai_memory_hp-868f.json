@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798284008964,
+  "updatedAt": 1798310887013,
   "memories": [
+    {
+      "id": "hokidraw_14255_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798310876586,
+      "latestPeriod": "14255",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 625,
+      "filterLabel": "Semua Data (625 baris)",
+      "watchedDigits": [
+        0,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "summaryText": "Analisis HokiDraw pada 625 baris menunjukkan distribusi stabil acak normal dengan dominasi jangka pendek pada digit 0, 5, 3, dan 4. Evaluasi 7 draw terbaru memperlihatkan akurasi BBFS dan rumus Mistik Lama yang masih berjalan efektif.",
+      "observationNotes": "Evaluasi 7 periode terakhir menunjukkan formula Mistik Lama menjadi acuan rumus Ekor yang paling sering cocok. | Digit 8 mengalami jeda ekstrem hingga 22 draw dibandingkan rata-rata 10.1 sehingga layak masuk radar pantauan. | Komposisi rasio Ganjil Genap dan B",
+      "backtestNote": "Saran AI lalu [0,2,3,5,8,9] (diuji 7 draw baru): cocok 18\/28 digit (64.3% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 034589",
+        "BBFS 5D: 03458",
+        "Twin Cadangan: 5",
+        "Paket Pola Utama: G-K-T0-S"
+      ]
+    },
     {
       "id": "hokidraw_14248_4d_p0",
       "marketId": "hokidraw",
@@ -655,7 +683,8 @@
         "25455 (twin 5)",
         "01522 (twin 2)",
         "44525 (twin 5)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14184_1798054566787",
@@ -681,7 +710,8 @@
         "25452 (twin 5)",
         "01529 (netral)",
         "44526 (twin 4)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14184_1798054327312",
@@ -707,7 +737,8 @@
         "0152 (twin netral)",
         "4452 (twin 4)",
         "5960 (genap besar)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14183_1798049924631",
