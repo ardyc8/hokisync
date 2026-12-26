@@ -1,9 +1,65 @@
 {
   "version": 1,
   "marketId": "hokidraw",
-  "updatedAt": 1798225293261,
-  "totalRecords": 602,
+  "updatedAt": 1798252417612,
+  "totalRecords": 609,
   "records": [
+    {
+      "period": "14239",
+      "dateTime": "Saturday, 26 December 2026 at 09:00 AM",
+      "dateOnly": "Saturday, 26 December 2026 at",
+      "timeOnly": "09:00 AM",
+      "number": "55063",
+      "createdAt": 1798252413796
+    },
+    {
+      "period": "14238",
+      "dateTime": "Saturday, 26 December 2026 at 08:00 AM",
+      "dateOnly": "Saturday, 26 December 2026 at",
+      "timeOnly": "08:00 AM",
+      "number": "70595",
+      "createdAt": 1798252413796
+    },
+    {
+      "period": "14237",
+      "dateTime": "Saturday, 26 December 2026 at 07:00 AM",
+      "dateOnly": "Saturday, 26 December 2026 at",
+      "timeOnly": "07:00 AM",
+      "number": "60940",
+      "createdAt": 1798252413796
+    },
+    {
+      "period": "14236",
+      "dateTime": "Saturday, 26 December 2026 at 06:00 AM",
+      "dateOnly": "Saturday, 26 December 2026 at",
+      "timeOnly": "06:00 AM",
+      "number": "67637",
+      "createdAt": 1798252413796
+    },
+    {
+      "period": "14235",
+      "dateTime": "Saturday, 26 December 2026 at 05:00 AM",
+      "dateOnly": "Saturday, 26 December 2026 at",
+      "timeOnly": "05:00 AM",
+      "number": "98607",
+      "createdAt": 1798252413796
+    },
+    {
+      "period": "14234",
+      "dateTime": "Saturday, 26 December 2026 at 04:00 AM",
+      "dateOnly": "Saturday, 26 December 2026 at",
+      "timeOnly": "04:00 AM",
+      "number": "64790",
+      "createdAt": 1798252413797
+    },
+    {
+      "period": "14233",
+      "dateTime": "Saturday, 26 December 2026 at 03:00 AM",
+      "dateOnly": "Saturday, 26 December 2026 at",
+      "timeOnly": "03:00 AM",
+      "number": "84098",
+      "createdAt": 1798252413797
+    },
     {
       "period": "14232",
       "dateTime": "Saturday, 26 December 2026 at 02:00 AM",
