@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798281662065,
+  "updatedAt": 1798284008964,
   "memories": [
+    {
+      "id": "hokidraw_14248_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798283998362,
+      "latestPeriod": "14248",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 3,
+      "filterLabel": "Rentang 2 Jam Terakhir (3 baris)",
+      "watchedDigits": [
+        0,
+        2,
+        3,
+        5,
+        8,
+        9
+      ],
+      "summaryText": "Analisis HokiDraw pada sampel kecil 3 baris menunjukkan dominasi kuat digit 5 dan 0, sementara paket BBFS sebelumnya berhasil memasukkan sebagian besar digit acak meski sampel masih terbatas.",
+      "observationNotes": "Sampel aktif sangat kecil yaitu 3 baris sehingga risiko overfitting perlu diwaspadai. | Rasio ganjil genap seimbang 50 banding 50 dengan dominasi besar 58.3 persen. | Evaluasi paket BBFS sebelumnya mencatatkan ketepatan 3 dari 4 digit pada draw terbaru.",
+      "backtestNote": "Saran AI lalu [1,2,3,5,7,9] (diuji 1 draw baru): cocok 3\/4 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 023589",
+        "Cadangan 7D: 0234589",
+        "Twin 5: 053589",
+        "Pola 2D Ikut: 50, 84, 56"
+      ]
+    },
     {
       "id": "hokidraw_14247_4d_p0",
       "marketId": "hokidraw",
