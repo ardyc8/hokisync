@@ -2,8 +2,8 @@
   "version": 1,
   "scope": "brain_inbox",
   "deviceId": "hp-868f",
-  "updatedAt": 1798281548815,
-  "contentHash": "2f6b74b92fbe5d5a7bbf2c9e",
+  "updatedAt": 1798281656278,
+  "contentHash": "6a915ade1dcb27c1b5aab26d",
   "coreLessons": [
     {
       "id": "les_master_hokidraw_4_UMUM_distribusistabilac",
@@ -79,21 +79,6 @@
       "createdAt": 1798052591909,
       "updatedAt": 1798052591913,
       "source": "ai_consolidated"
-    },
-    {
-      "id": "les_ai_1798275055934_3",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Backtest Konsisten",
-      "content": "Hasil evaluasi backtest historis berjalan stabil mendekati standar acak normal tanpa anomali struktural signifikan.",
-      "category": "UMUM",
-      "confidenceScore": 90,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798275055934,
-      "updatedAt": 1798275055947,
-      "source": "auto_ai"
     },
     {
       "id": "les_ai_1798275055934_2",
@@ -213,6 +198,21 @@
       "isActive": true,
       "createdAt": 1798225400173,
       "updatedAt": 1798225400187,
+      "source": "auto_ai"
+    },
+    {
+      "id": "les_ai_1798275055934_3",
+      "marketId": "hokidraw",
+      "digitsMode": 0,
+      "title": "Evaluasi Sebaran Sampel Sedang",
+      "content": "Sampel 49 baris menunjukkan kestabilan Chi-Square yang sejalan dengan memori jangka panjang.",
+      "category": "TREN",
+      "confidenceScore": 70,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798275055934,
+      "updatedAt": 1798281655560,
       "source": "auto_ai"
     },
     {
