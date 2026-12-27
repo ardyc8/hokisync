@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798380785316,
+  "updatedAt": 1798400939136,
   "memories": [
+    {
+      "id": "hokidraw_14280_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798400927930,
+      "latestPeriod": "14280",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 650,
+      "filterLabel": "Semua Data (650 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "summaryText": "Kondisi data HokiDraw terbaru menunjukkan stabilitas acak normal dengan dominasi jangka pendek pada digit 9 dan 0, sementara evaluasi 8 draw terakhir mencatat akurasi BBFS kisaran 59.4% yang sejalan dengan ekspektasi statistik.",
+      "observationNotes": "Akurasi BBFS sebelumnya pada 8 draw terakhir mencapai 59.4%, sejalan dengan probabilitas acak normal. | Digit 8 mencatatkan jeda kemunculan terpanjang di posisi Ekor yaitu 23 draw dari rata-rata 10.4. | Rasio Ganjil-Genap dan Besar-Kecil terpantau seimbang den",
+      "backtestNote": "Saran AI lalu [0,2,3,4,6,9] (diuji 8 draw baru): cocok 19\/32 digit (59.4% vs acak 60.0% — sesuai ekspektasi acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 014678",
+        "Cadangan 7D: 0146782",
+        "Twin Fokus: 004678",
+        "Paket 4D Utama: 0148"
+      ]
+    },
     {
       "id": "hokidraw_14272_4d_p0",
       "marketId": "hokidraw",
@@ -667,7 +695,8 @@
         "51307 (twin 7)",
         "41035 (twin 3)",
         "80132 (twin 1)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14197_1798101487968",
