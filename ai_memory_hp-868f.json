@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798323029269,
+  "updatedAt": 1798351067032,
   "memories": [
+    {
+      "id": "hokidraw_14266_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798351056960,
+      "latestPeriod": "14266",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 636,
+      "filterLabel": "Semua Data (636 baris)",
+      "watchedDigits": [
+        0,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "summaryText": "Analisis HokiDraw pada 636 baris menunjukkan sebaran stabil dengan dominasi jangka pendek pada digit 9 dan 0, sementara evaluasi paket BBFS sebelumnya mencatat akurasi digit yang solid namun perlu penyesuaian pada kemunculan twin.",
+      "observationNotes": "Akurasi pantauan digit kumulatif konsisten berada di kisaran target probabilitas acak normal. | Formula Mistik Lama menunjukkan performa historis paling tinggi pada posisi ekor sebesar 12.0%. | Pola struktur himpunan BBFS aktif pada pola ganjil-besar-twin deng",
+      "backtestNote": "Saran AI lalu [1,3,4,5,8,9] (diuji 7 draw baru): cocok 20\/28 digit (71.4% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 034689",
+        "BBFS 5D: 03489",
+        "Twin Pendukung: 99",
+        "Cadangan 2D: 90"
+      ]
+    },
     {
       "id": "hokidraw_14259_4d_p0",
       "marketId": "hokidraw",
