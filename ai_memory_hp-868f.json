@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798367115075,
+  "updatedAt": 1798372364072,
   "memories": [
+    {
+      "id": "hokidraw_14272_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798372354271,
+      "latestPeriod": "14272",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 642,
+      "filterLabel": "Semua Data (642 baris)",
+      "watchedDigits": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        9
+      ],
+      "summaryText": "Data terbaru menunjukkan pergeseran ke arah digit kecil dan genap pada 2 draw terakhir, dengan akurasi kumulatif sebelumnya di kisaran 42.1% yang sejalan dengan sebaran acak normal.",
+      "observationNotes": "Evaluasi BBFS sebelumnya mencatat akurasi 2 hingga 3 digit masuk pada 2 draw terbaru. | Rumus Mistik Lama mencatat kecocokan historis tertinggi di posisi ekor sebesar 12.0%. | Digit jeda panjang seperti 6 dan 4 mulai menunjukkan peningkatan potensi kemunculan.",
+      "backtestNote": "Saran AI lalu [0,1,3,5,6,9] (diuji 2 draw baru): cocok 4\/8 digit (50.0% vs acak 60.0% — di bawah rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 023469",
+        "Cadangan 7D: 0234689",
+        "Twin Pendukung: 4499",
+        "Paket 2D Kuat: 43, 62, 09"
+      ]
+    },
     {
       "id": "hokidraw_14270_4d_p0",
       "marketId": "hokidraw",
