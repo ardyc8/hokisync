@@ -1,34 +1,34 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798364226327,
+  "updatedAt": 1798367115075,
   "memories": [
     {
       "id": "hokidraw_14270_4d_p0",
       "marketId": "hokidraw",
-      "createdAt": 1798364214649,
+      "createdAt": 1798367104768,
       "latestPeriod": "14270",
       "digitsMode": 4,
       "positionIndex": 0,
-      "sampleCount": 17,
-      "filterLabel": "Harian: Min, 27 Des 26 (17 baris)",
+      "sampleCount": 640,
+      "filterLabel": "Semua Data (640 baris)",
       "watchedDigits": [
         0,
         1,
         3,
         5,
-        8,
+        6,
         9
       ],
-      "summaryText": "Analisis HokiDraw memperlihatkan dominasi jangka pendek pada digit 0, 9, dan 5, dengan akurasi kumulatif stabil di kisaran 42.1% yang selaras dengan kaidah probabilitas acak normal.",
-      "observationNotes": "Sampel kecil 17 draw menunjukkan akurasi digit kumulatif yang konsisten dengan uji acak. | Rumus Geser +-1 mendominasi akurasi historis ekor dengan tingkat ketepatan 31.3%. | Digit 1 dan 3 mencatat jeda kemunculan memanjang yang perlu diwaspadai sebagai potens",
+      "summaryText": "Analisis HokiDraw memperlihatkan dominasi jangka pendek pada digit 0, 9, dan 8 dengan akurasi kumulatif stabil di kisaran 42.1%, sejalan dengan distribusi acak normal.",
+      "observationNotes": "Rasio Ganjil Genap dan Besar Kecil tetap stabil mengikuti kaidah probabilitas acak normal. | Digit 6 dan 4 mengalami jeda kemunculan yang cukup panjang dan layak masuk radar pantauan. | Rumus Mistik Lama menjadi acuan konversi Ekor terkuat dengan akurasi histo",
       "backtestNote": "",
       "source": "local",
       "trackedCombos": [
-        "BBFS 6D: 013589",
-        "Cadangan 7D: 0135789",
-        "Twin Utama: 003589",
-        "Paket 2D: 05, 19, 38, 59"
+        "BBFS 6D: 013569",
+        "BBFS Cadangan: 013469",
+        "Twin Pendukung: 66 atau 99",
+        "Pola 2D Top: 06, 19, 36"
       ]
     },
     {
