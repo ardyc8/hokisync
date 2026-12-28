@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798451452348,
+  "updatedAt": 1798473921843,
   "memories": [
+    {
+      "id": "hokidraw_14301_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798473911548,
+      "latestPeriod": "14301",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 671,
+      "filterLabel": "Semua Data (671 baris)",
+      "watchedDigits": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        9
+      ],
+      "summaryText": "Analisis HokiDraw pada 671 baris menunjukkan dominasi jangka pendek pada digit 2, 0, 4, dan 9 dengan akurasi BBFS kumulatif stabil di kisaran 42.1%. Evaluasi 7 draw terbaru mendapati akurasi parsial pada digit cadangan.",
+      "observationNotes": "Jeda ekstrem terlihat pada digit 6 dengan jeda 27 draw melampaui rata-rata historis 10.9. | Paket BBFS sebelumnya mencatat kecocokan parsial pada beberapa periode namun memerlukan penyesuaian bobot. | Rumus Mistik Lama mencatatkan kecocokan historis tertinggi ",
+      "backtestNote": "Saran AI lalu [1,2,4,5,7,9] (diuji 7 draw baru): cocok 14\/28 digit (50.0% vs acak 60.0% — di bawah rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 024569",
+        "Twin Pendukung: 2",
+        "Paket Cadangan: 124792",
+        "Paket 2D: 30, 58, 71"
+      ]
+    },
     {
       "id": "hokidraw_14294_4d_p0",
       "marketId": "hokidraw",
@@ -681,7 +709,8 @@
         "511422 (twin 2)",
         "136288 (twin 8)",
         "955033 (twin 3)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14225_1798203551640",
@@ -705,7 +734,8 @@
       "trackedCombos": [
         "134225 (twin 2)",
         "314222 (twin 2)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14221_1798188343410",
