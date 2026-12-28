@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798473921843,
+  "updatedAt": 1798477851149,
   "memories": [
+    {
+      "id": "hokidraw_14302_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798477827172,
+      "latestPeriod": "14302",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 672,
+      "filterLabel": "Semua Data (672 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        9
+      ],
+      "summaryText": "Kondisi data HokiDraw menunjukkan penguatan pada digit 2, 0, 9, dan 4 dalam jangka pendek dengan akurasi BBFS kumulatif stabil di kisaran 42.1%. Evaluasi draw terbaru 1917 menunjukkan 1 digit lolos pada prediksi sebelumnya.",
+      "observationNotes": "Analisis backtest menunjukkan akurasi kumulatif stabil sesuai kaidah probabilitas acak normal. | Digit 6 mengalami jeda kemunculan terpanjang di posisi ekor mencapai 28 draw. | Komposisi ganjil genap dan besar kecil pada data historis bergerak seimbang.",
+      "backtestNote": "Saran AI lalu [0,2,4,5,6,9] (diuji 1 draw baru): cocok 1\/4 digit (25.0% vs acak 60.0% — di bawah rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 012469",
+        "Twin Kandidat: 1917",
+        "Cadangan Ekor: 6",
+        "Pola Aktif: G-B-T1-S"
+      ]
+    },
     {
       "id": "hokidraw_14301_4d_p0",
       "marketId": "hokidraw",
