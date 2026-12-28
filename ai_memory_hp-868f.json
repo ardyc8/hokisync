@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798415855114,
+  "updatedAt": 1798434922006,
   "memories": [
+    {
+      "id": "hokidraw_14290_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798434910919,
+      "latestPeriod": "14290",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 660,
+      "filterLabel": "Semua Data (660 baris)",
+      "watchedDigits": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "summaryText": "Data HokiDraw terbaru pada 660 baris mencatat stabilitas acak normal dengan dominasi jangka pendek pada digit 4, 7, 2, dan 9 serta koreksi akurasi BBFS pada periode sebelumnya.",
+      "observationNotes": "Evaluasi 6 draw terakhir menunjukkan paket BBFS sebelumnya mencatat akurasi yang stabil namun perlu penyesuaian bobot. | Rumus Mistik Lama mencatat sejarah kecocokan tertinggi untuk posisi ekor pada sampel aktif ini. | Pola siklus Genap Kecil NoTwin SumSedang ",
+      "backtestNote": "Saran AI lalu [0,1,4,5,7,9] (diuji 6 draw baru): cocok 15\/24 digit (62.5% vs acak 60.0% — sesuai ekspektasi acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 124579",
+        "Cadangan 7D: 1234579",
+        "Twin Pendukung: 99",
+        "Paket Kombinasi: 24795"
+      ]
+    },
     {
       "id": "hokidraw_14284_4d_p0",
       "marketId": "hokidraw",
@@ -673,7 +701,8 @@
       "trackedCombos": [
         "132483 (twin 3)",
         "31248 (BBFS 5D)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14218_1798176920002",
