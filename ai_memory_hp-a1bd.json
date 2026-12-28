@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798395732657,
+  "updatedAt": 1798432265655,
   "memories": [
+    {
+      "id": "hokidraw_14289_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798432252874,
+      "latestPeriod": "14289",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 13,
+      "filterLabel": "Rentang 12 Jam Terakhir (13 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        9
+      ],
+      "summaryText": "Analisis 13 draw terakhir HokiDraw menunjukkan dominasi kuat pada digit 7, 4, dan 0 dengan pola sebaran yang wajar namun sampel kecil perlu diwaspadai.",
+      "observationNotes": "Sampel kecil 13 draw membuat hasil statistik rawan kebetulan dan memerlukan kehati-hatian. | Rasio Ganjil\/Genap dan Besar\/Kecil terpantau seimbang mendekati probabilitas acak murni. | Peluang kembar atau twin berada di kisaran 30.8 persen dengan digit pantauan",
+      "backtestNote": "Saran AI lalu [0,1,4,5,7,9] (diuji 10 draw baru): cocok 30\/40 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 8D: 01245789",
+        "BBFS 6D Acuan: 012479",
+        "Cadangan Twin: 147288",
+        "Paket Pendukung: 047819"
+      ]
+    },
     {
       "id": "hokidraw_14279_4d_p0",
       "marketId": "hokidraw",
@@ -597,7 +625,8 @@
       "summaryText": "Data HokiDraw 547 baris menunjukkan sebaran stabil dengan rasio ganjil genap seimbang dan evaluasi backtest konsisten mendekati standar acak.",
       "observationNotes": "Rasio ganjil genap sangat seimbang di kisaran 50.1 banding 49.9 persen. | Rumus Mistik Lama mencatat kecocokan historis tertinggi sebesar 11.7 persen. | Evaluasi periode terbaru menunjukkan pergerakan ekor bergeser dari tren sebelumnya.",
       "backtestNote": "1 periode baru | Pantauan [0,1,3,4]: muncul 2\/4 digit (50.0% vs ekspektasi 40.0% — di atas rata-rata acak)",
-      "source": "local"
+      "source": "local",
+      "isArchived": true
     },
     {
       "id": "hokidraw_14177_1798030500698",
