@@ -2,24 +2,9 @@
   "version": 1,
   "scope": "brain_inbox",
   "deviceId": "hp-868f",
-  "updatedAt": 1798543196970,
-  "contentHash": "2efd8c141424a4373fcc583b",
+  "updatedAt": 1798543255650,
+  "contentHash": "02a479004872832e25127489",
   "coreLessons": [
-    {
-      "id": "les_ai_1798543196892_5",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Pola Karakter Twin",
-      "content": "Kehadiran karakter twin seperti pada sampel 142838 dan 31248 tercatat dalam batas distribusi normal acak tanpa mengganggu stabilitas sistem.",
-      "category": "TWIN",
-      "confidenceScore": 95,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798543196892,
-      "updatedAt": 1798543196919,
-      "source": "auto_ai"
-    },
     {
       "id": "les_ai_1798543196892_4",
       "marketId": "hokidraw",
@@ -78,21 +63,6 @@
       "isActive": true,
       "createdAt": 1798543196892,
       "updatedAt": 1798543196906,
-      "source": "auto_ai"
-    },
-    {
-      "id": "les_ai_1798543196892_0",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Konsistensi Probabilitas Acak Murni",
-      "content": "Evaluasi backtest jangka panjang menegaskan bahwa performa model HokiDraw selaras dengan hukum probabilitas acak murni tanpa anomali struktural.",
-      "category": "RUMUS",
-      "confidenceScore": 95,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798543196892,
-      "updatedAt": 1798543196894,
       "source": "auto_ai"
     },
     {
@@ -246,6 +216,21 @@
       "source": "ai_consolidated"
     },
     {
+      "id": "les_ai_1798543196892_0",
+      "marketId": "hokidraw",
+      "digitsMode": 0,
+      "title": "Akurasi Rumus Geser",
+      "content": "Rumus Geser plus minus 1 memimpin akurasi Ekor sebesar 33.3 persen.",
+      "category": "RUMUS",
+      "confidenceScore": 65,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798543196892,
+      "updatedAt": 1798543255611,
+      "source": "auto_ai"
+    },
+    {
       "id": "les_1798054761582",
       "marketId": "hokidraw",
       "digitsMode": 0,
@@ -274,6 +259,21 @@
       "createdAt": 1798054448387,
       "updatedAt": 1798054448387,
       "source": "local"
+    },
+    {
+      "id": "les_ai_1798543196892_5",
+      "marketId": "hokidraw",
+      "digitsMode": 0,
+      "title": "Peluang Twin Aktif",
+      "content": "Peluang kembar atau twin bertahan di kisaran 53.1 persen pada rentang 49 data.",
+      "category": "TWIN",
+      "confidenceScore": 60,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798543196892,
+      "updatedAt": 1798543255615,
+      "source": "auto_ai"
     },
     {
       "id": "les_master_toto_macau_4d_4_RUMUS_baselinepolatotoma",
@@ -814,7 +814,7 @@
       "evalHits": 1,
       "evalTrials": 5,
       "confidenceScore": 53,
-      "updatedAt": 1798543191516,
+      "updatedAt": 1798543252075,
       "recentResults": "010",
       "consecutiveMisses": 1,
       "lifecycleStatus": "AKTIF",
@@ -880,7 +880,7 @@
       "evalHits": 0,
       "evalTrials": 5,
       "confidenceScore": 42,
-      "updatedAt": 1798543191521,
+      "updatedAt": 1798543252076,
       "recentResults": "0000",
       "consecutiveMisses": 4,
       "lifecycleStatus": "TIDUR",
