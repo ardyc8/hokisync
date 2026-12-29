@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798520231082,
+  "updatedAt": 1798520570576,
   "memories": [
+    {
+      "id": "hokidraw_14314_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798520558240,
+      "latestPeriod": "14314",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 684,
+      "filterLabel": "Semua Data (684 baris)",
+      "watchedDigits": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "summaryText": "Kondisi data terbaru di pasaran HokiDraw menunjukkan penguatan pada digit 9 dan 6 di jangka pendek, sementara komposisi Ganjil Genap dan Besar Kecil bergerak sangat seimbang.",
+      "observationNotes": "Evaluasi paket BBFS sebelumnya berhasil memasukkan 3 dari 4 digit pada periode terbaru. | Digit 4 mengalami jeda panjang mencapai 29 periode dan layak masuk perhitungan penyeimbang. | Rumus Mistik Lama menjadi acuan transisi ekor yang paling sering selaras sec",
+      "backtestNote": "Saran AI lalu [0,2,4,6,8,9] (diuji 1 draw baru): cocok 3\/4 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 124679",
+        "Cadangan 7D: 1246790",
+        "Twin Pantauan: 22",
+        "Paket Pola 4D: 9582"
+      ]
+    },
     {
       "id": "hokidraw_14313_4d_p0",
       "marketId": "hokidraw",
