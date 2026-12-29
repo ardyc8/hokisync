@@ -1,12 +1,12 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798520628042,
+  "updatedAt": 1798520640038,
   "memories": [
     {
       "id": "hokidraw_14314_4d_p0",
       "marketId": "hokidraw",
-      "createdAt": 1798520616749,
+      "createdAt": 1798520628010,
       "latestPeriod": "14314",
       "digitsMode": 4,
       "positionIndex": 0,
@@ -20,14 +20,15 @@
         7,
         9
       ],
-      "summaryText": "Halo bosku! Berdasarkan data terbaru HokiDraw, digit 9 dan 6 masih jadi bintang lapangan jangka pendek, sementara pergerakan angka secara umum sangat stabil mengikuti pola acak normal.",
-      "observationNotes": "Rasio Ganjil 47.3% berbanding Genap 52.7% sangat ideal dan seimbang. | Angka 4 dan 0 sedang mengalami jeda panjang yang patut diwaspadai untuk pemulihan siklus. | Rumus Geser ±1 pada Ekor menunjukkan akurasi historis tertinggi sebesar 33.3%.",
+      "summaryText": "Halo bosku! Berdasarkan data HokiDraw periode ini, digit 9 dan 6 masih menjadi bintang jangka pendek, sementara pergerakan secara umum tetap stabil dan seimbang mengikuti pola acak normal.",
+      "observationNotes": "Dominasi jangka pendek dipegang kuat oleh digit 9 dan 6 pada 20 draw terakhir. | Rasio Ganjil berbanding Genap terpantau di angka 47.3% banding 52.7%. | Rasio Besar berbanding Kecil berada di kisaran 50.7% banding 49.3%.",
       "backtestNote": "",
       "source": "local",
       "trackedCombos": [
-        "BBFS 6D Utama: 024679",
-        "BBFS Cadangan: 124679",
-        "Twin Pendukung: 22 dan 99"
+        "BBFS 6D: 024679",
+        "BBFS 7D: 0124679",
+        "Twin Cadangan: 22",
+        "Paket Pola Utama: 9682"
       ]
     },
     {
