@@ -2,8 +2,8 @@
   "version": 1,
   "scope": "brain_inbox",
   "deviceId": "hp-868f",
-  "updatedAt": 1798520622934,
-  "contentHash": "dbb9f8e9caf5d787b7f56374",
+  "updatedAt": 1798520635391,
+  "contentHash": "d0a18ec05eaa822dbdc91803",
   "coreLessons": [
     {
       "id": "les_ai_1798520622896_3",
@@ -18,21 +18,6 @@
       "isActive": true,
       "createdAt": 1798520622896,
       "updatedAt": 1798520622903,
-      "source": "auto_ai"
-    },
-    {
-      "id": "les_ai_1798520622896_2",
-      "marketId": "hokidraw",
-      "digitsMode": 0,
-      "title": "Distribusi Normal Sebaran 4D",
-      "content": "Analisis data historis menunjukkan sebaran 4D yang stabil sesuai kaidah probabilitas acak normal dengan uji Chi-Square konsisten.",
-      "category": "UMUM",
-      "confidenceScore": 95,
-      "hitCount": 0,
-      "trialCount": 0,
-      "isActive": true,
-      "createdAt": 1798520622896,
-      "updatedAt": 1798520622902,
       "source": "auto_ai"
     },
     {
@@ -228,6 +213,21 @@
       "isActive": true,
       "createdAt": 1798415850531,
       "updatedAt": 1798415850537,
+      "source": "auto_ai"
+    },
+    {
+      "id": "les_ai_1798520622896_2",
+      "marketId": "hokidraw",
+      "digitsMode": 0,
+      "title": "Stabilitas Sebaran Acak",
+      "content": "Evaluasi data menunjukkan Chi-Square 8.22 menegaskan sebaran acak normal yang konsisten.",
+      "category": "UMUM",
+      "confidenceScore": 70,
+      "hitCount": 0,
+      "trialCount": 0,
+      "isActive": true,
+      "createdAt": 1798520622896,
+      "updatedAt": 1798520635363,
       "source": "auto_ai"
     },
     {
@@ -799,7 +799,7 @@
       "evalHits": 0,
       "evalTrials": 2,
       "confidenceScore": 52,
-      "updatedAt": 1798520616757,
+      "updatedAt": 1798520628017,
       "recentResults": "00",
       "consecutiveMisses": 1,
       "lifecycleStatus": "AKTIF",
@@ -865,7 +865,7 @@
       "evalHits": 0,
       "evalTrials": 5,
       "confidenceScore": 38,
-      "updatedAt": 1798520616762,
+      "updatedAt": 1798520628023,
       "recentResults": "0000",
       "consecutiveMisses": 4,
       "lifecycleStatus": "TIDUR",
