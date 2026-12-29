@@ -1,9 +1,17 @@
 {
   "version": 1,
   "marketId": "hokidraw",
-  "updatedAt": 1798561583086,
-  "totalRecords": 695,
+  "updatedAt": 1798564522704,
+  "totalRecords": 696,
   "records": [
+    {
+      "period": "14326",
+      "dateTime": "Wednesday, 30 December 2026 at 00:00 AM",
+      "dateOnly": "Wednesday, 30 December 2026 at",
+      "timeOnly": "00:00 AM",
+      "number": "15609",
+      "createdAt": 1798564518742
+    },
     {
       "period": "14325",
       "dateTime": "Tuesday, 29 December 2026 at 23:00 PM",
