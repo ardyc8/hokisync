@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798520640038,
+  "updatedAt": 1798543200785,
   "memories": [
+    {
+      "id": "hokidraw_14320_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798543191506,
+      "latestPeriod": "14320",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 49,
+      "filterLabel": "Rentang 48 Jam Terakhir (49 baris)",
+      "watchedDigits": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "summaryText": "Halo bosku! Berdasarkan data HokiDraw terbaru, digit 9 dan 6 masih mendominasi jangka pendek dengan sebaran yang stabil mengikuti hukum probabilitas acak normal.",
+      "observationNotes": "Jeda ekstrem terpantau pada digit 5 yang beristirahat cukup lama dengan jeda 10 kali draw. | Performa rumus geser plus minus satu mencatatkan akurasi historis tertinggi sebesar 33.3% pada posisi Ekor. | Paket BBFS sebelumnya berhasil memasukkan angka kembar 2 ",
+      "backtestNote": "Saran AI lalu [0,2,4,6,7,9] (diuji 6 draw baru): cocok 18\/24 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 145679",
+        "Cadangan 7D: 1456792",
+        "Twin Pantauan: 22",
+        "Paket Pendukung: 4962"
+      ]
+    },
     {
       "id": "hokidraw_14314_4d_p0",
       "marketId": "hokidraw",
@@ -690,7 +718,8 @@
         "142838 (twin 8)",
         "31248 (twin 8)",
         "51428 (twin 8)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14228_1798212736021",
