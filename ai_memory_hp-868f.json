@@ -1,34 +1,33 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798520570576,
+  "updatedAt": 1798520628042,
   "memories": [
     {
       "id": "hokidraw_14314_4d_p0",
       "marketId": "hokidraw",
-      "createdAt": 1798520558240,
+      "createdAt": 1798520616749,
       "latestPeriod": "14314",
       "digitsMode": 4,
       "positionIndex": 0,
-      "sampleCount": 684,
-      "filterLabel": "Semua Data (684 baris)",
+      "sampleCount": 37,
+      "filterLabel": "Mingguan: 28 Des – 03 Jan 27 (37 baris)",
       "watchedDigits": [
-        1,
+        0,
         2,
         4,
         6,
         7,
         9
       ],
-      "summaryText": "Kondisi data terbaru di pasaran HokiDraw menunjukkan penguatan pada digit 9 dan 6 di jangka pendek, sementara komposisi Ganjil Genap dan Besar Kecil bergerak sangat seimbang.",
-      "observationNotes": "Evaluasi paket BBFS sebelumnya berhasil memasukkan 3 dari 4 digit pada periode terbaru. | Digit 4 mengalami jeda panjang mencapai 29 periode dan layak masuk perhitungan penyeimbang. | Rumus Mistik Lama menjadi acuan transisi ekor yang paling sering selaras sec",
-      "backtestNote": "Saran AI lalu [0,2,4,6,8,9] (diuji 1 draw baru): cocok 3\/4 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "summaryText": "Halo bosku! Berdasarkan data terbaru HokiDraw, digit 9 dan 6 masih jadi bintang lapangan jangka pendek, sementara pergerakan angka secara umum sangat stabil mengikuti pola acak normal.",
+      "observationNotes": "Rasio Ganjil 47.3% berbanding Genap 52.7% sangat ideal dan seimbang. | Angka 4 dan 0 sedang mengalami jeda panjang yang patut diwaspadai untuk pemulihan siklus. | Rumus Geser ±1 pada Ekor menunjukkan akurasi historis tertinggi sebesar 33.3%.",
+      "backtestNote": "",
       "source": "local",
       "trackedCombos": [
-        "BBFS 6D: 124679",
-        "Cadangan 7D: 1246790",
-        "Twin Pantauan: 22",
-        "Paket Pola 4D: 9582"
+        "BBFS 6D Utama: 024679",
+        "BBFS Cadangan: 124679",
+        "Twin Pendukung: 22 dan 99"
       ]
     },
     {
@@ -716,7 +715,8 @@
         "31528",
         "82635",
         "51328"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14227_1798209153354",
