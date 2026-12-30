@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798543263557,
+  "updatedAt": 1798616170661,
   "memories": [
+    {
+      "id": "hokidraw_14340_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798616151465,
+      "latestPeriod": "14340",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 710,
+      "filterLabel": "Semua Data (710 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8
+      ],
+      "summaryText": "Halo bosku! Kondisi data terbaru HokiDraw menunjukkan pergeseran tren di mana digit 0, 4, 5, dan 8 mulai mendominasi jangka pendek, sementara akurasi kumulatif tetap stabil di kisaran 42.1% mengikuti pola acak normal.",
+      "observationNotes": "Evaluasi 20 draw baru menunjukkan akurasi saran AI sebelumnya berada di kisaran 62.5% yang sejalan dengan ekspektasi acak. | Digit 1 mengalami jeda panjang mencapai 24 periode dan layak diwaspadai sebagai penyeimbang. | Pola aktif saat ini didominasi oleh komb",
+      "backtestNote": "Saran AI lalu [1,4,5,6,7,9] (diuji 20 draw baru): cocok 50\/80 digit (62.5% vs acak 60.0% — sesuai ekspektasi acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 014578",
+        "Cadangan 7D: 0145789",
+        "Twin Pantauan: 00 dan 88",
+        "Paket Pola Aktif: 0458"
+      ]
+    },
     {
       "id": "hokidraw_14320_4d_p0",
       "marketId": "hokidraw",
@@ -693,7 +721,8 @@
         "31248 (twin 8)",
         "13246",
         "31258"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14228_1798213003588",
