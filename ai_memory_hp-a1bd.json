@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798596566605,
+  "updatedAt": 1798649057119,
   "memories": [
+    {
+      "id": "hokidraw_14349_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798649047350,
+      "latestPeriod": "14349",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 24,
+      "filterLabel": "Harian: Rab, 30 Des 26 (24 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        8
+      ],
+      "summaryText": "Analisis 24 baris HokiDraw menunjukkan sebaran acak normal dengan dominasi digit 0 dan 5, di mana evaluasi BBFS sebelumnya menunjukkan akurasi 58.9% yang sejalan dengan fluktuasi probabilitas.",
+      "observationNotes": "Sampel kecil 24 baris memerlukan kehati-hatian terhadap potensi overfitting statistik. | Rasio Ganjil-Genap (45.8% \/ 54.2%) dan Besar-Kecil (50.0% \/ 50.0%) sangat seimbang. | Peluang kembar (twin) tercatat 33.3% dengan digit 0 sebagai pantauan utama.",
+      "backtestNote": "Saran AI lalu [0,1,2,4,5,6] (diuji 14 draw baru): cocok 33\/56 digit (58.9% vs acak 60.0% — sesuai ekspektasi acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 8D: 01245678",
+        "BBFS 6D: 012458",
+        "Cadangan Twin: 0088",
+        "Paket Kombinasi: 051824"
+      ]
+    },
     {
       "id": "hokidraw_14335_4d_p0",
       "marketId": "hokidraw",
