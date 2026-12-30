@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798432265655,
+  "updatedAt": 1798596566605,
   "memories": [
+    {
+      "id": "hokidraw_14335_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798596557500,
+      "latestPeriod": "14335",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 9,
+      "filterLabel": "Rentang 8 Jam Terakhir (9 baris)",
+      "watchedDigits": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "summaryText": "Analisis 9 baris HokiDraw menunjukkan dominasi digit 1, 4, dan 0 dengan rasio sampel kecil yang memerlukan kehati-hatian terhadap overfitting statistik.",
+      "observationNotes": "Sampel kecil 9 baris rawan kebetulan sehingga pergerakan jangka pendek sangat dinamis. | Rumus Mistik Baru menunjukkan akurasi historis tertinggi sebesar 25.0 persen pada posisi ekor. | Pola aktif Genap Besar NoTwin menunjukkan konsistensi berulang yang stabil",
+      "backtestNote": "",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D Utama: 012456",
+        "BBFS 7D Cadangan: 0124567",
+        "BBFS 8D Lengkap: 01245678",
+        "Twin Pantauan: 44 atau 11"
+      ]
+    },
     {
       "id": "hokidraw_14289_4d_p0",
       "marketId": "hokidraw",
