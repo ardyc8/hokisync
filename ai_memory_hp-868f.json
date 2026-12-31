@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798616170661,
+  "updatedAt": 1798753161544,
   "memories": [
+    {
+      "id": "hokidraw_14378_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798753150814,
+      "latestPeriod": "14378",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 98,
+      "filterLabel": "Mingguan: 28 Des – 03 Jan 27 (98 baris)",
+      "watchedDigits": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "summaryText": "Halo bosku! Kondisi data HokiDraw menunjukkan digit 4, 6, dan 9 sangat dominan di jangka pendek dengan sebaran yang stabil dan seimbang mengikuti pola acak normal.",
+      "observationNotes": "Digit 4 mencatat jeda terpanjang hingga 40 periode namun mulai bangkit kembali di draw terbaru. | Rasio Ganjil 45.9% dan Genap 54.1% berjalan sangat seimbang sesuai ekspektasi statistik. | Rumus Geser +\/-1 menjadi acuan historis paling akurat pada posisi Ekor ",
+      "backtestNote": "Saran AI lalu [0,1,4,5,7,8] (diuji 35 draw baru): cocok 81\/140 digit (57.9% vs acak 60.0% — sesuai ekspektasi acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D Utama: 245689",
+        "BBFS Cadangan: 024568",
+        "Twin Pantauan: 88",
+        "Paket Kombinasi: 249682"
+      ]
+    },
     {
       "id": "hokidraw_14340_4d_p0",
       "marketId": "hokidraw",
@@ -695,7 +723,8 @@
         "31258 (twin 5)",
         "01346 (twin 4)",
         "93521 (twin 1)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14228_1798213031644",
