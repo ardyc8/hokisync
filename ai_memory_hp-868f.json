@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798753161544,
+  "updatedAt": 1798754627503,
   "memories": [
+    {
+      "id": "hokidraw_14379_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798754618060,
+      "latestPeriod": "14379",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 99,
+      "filterLabel": "Mingguan: 28 Des – 03 Jan 27 (99 baris)",
+      "watchedDigits": [
+        2,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "summaryText": "Halo bosku! Data HokiDraw terbaru menunjukkan digit 2, 4, dan 9 kembali mendominasi dengan komposisi acak normal yang stabil, sementara paket BBFS sebelumnya berhasil masuk 3 digit pada draw 14379.",
+      "observationNotes": "Evaluasi BBFS sebelumnya [2,4,5,6,8,9] berhasil mengamankan 3 dari 4 digit pada period 14379. | Digit 4 mengalami jeda panjang hingga 41 draw pada posisi ekor, layak masuk pantauan ketat. | Rumus Geser ±1 mendominasi akurasi historis ekor dengan persentase 27.",
+      "backtestNote": "Saran AI lalu [2,4,5,6,8,9] (diuji 1 draw baru): cocok 3\/4 digit (75.0% vs acak 60.0% — di atas rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 245689",
+        "BBFS Cadangan: 024568",
+        "Twin Pendukung: 224889",
+        "Paket Ekor Kuat: 4256"
+      ]
+    },
     {
       "id": "hokidraw_14378_4d_p0",
       "marketId": "hokidraw",
@@ -697,7 +725,8 @@
         "314563 (twin 3)",
         "413564 (twin 4)",
         "513465 (twin 5)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14231_1798223390480",
