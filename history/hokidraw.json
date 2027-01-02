@@ -1,9 +1,25 @@
 {
   "version": 1,
   "marketId": "hokidraw",
-  "updatedAt": 1798884188812,
-  "totalRecords": 763,
+  "updatedAt": 1798892145444,
+  "totalRecords": 765,
   "records": [
+    {
+      "period": "14417",
+      "dateTime": "Saturday, 2 January 2027 at 19:00 PM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "19:00 PM",
+      "number": "46692",
+      "createdAt": 1798892141489
+    },
+    {
+      "period": "14416",
+      "dateTime": "Saturday, 2 January 2027 at 18:00 PM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "18:00 PM",
+      "number": "03211",
+      "createdAt": 1798892141490
+    },
     {
       "period": "14415",
       "dateTime": "Saturday, 2 January 2027 at 17:00 PM",
