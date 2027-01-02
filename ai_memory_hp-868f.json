@@ -1,8 +1,36 @@
 {
   "version": 4,
   "scope": "device_memory",
-  "updatedAt": 1798754627503,
+  "updatedAt": 1798857666650,
   "memories": [
+    {
+      "id": "hokidraw_14407_4d_p0",
+      "marketId": "hokidraw",
+      "createdAt": 1798857656411,
+      "latestPeriod": "14407",
+      "digitsMode": 4,
+      "positionIndex": 0,
+      "sampleCount": 755,
+      "filterLabel": "Semua Data (755 baris)",
+      "watchedDigits": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "summaryText": "Halo bosku! Kondisi data HokiDraw terbaru menunjukkan digit 1, 2, 3, dan 0 mendominasi jangka pendek dengan sebaran yang stabil, sementara paket BBFS sebelumnya mencatat akurasi 3 digit pada beberapa periode.",
+      "observationNotes": "Evaluasi paket BBFS sebelumnya berhasil masuk 3 digit pada periode 14403 dan 14406. | Rasio ganjil genap dan besar kecil tetap seimbang di kisaran 50 persen. | Digit 4 mengalami jeda panjang yang menarik dicermati sebagai penyeimbang.",
+      "backtestNote": "Saran AI lalu [2,4,5,6,8,9] (diuji 9 draw baru): cocok 19\/36 digit (52.8% vs acak 60.0% — di bawah rata-rata acak)",
+      "source": "local",
+      "trackedCombos": [
+        "BBFS 6D: 123478",
+        "BBFS Cadangan: 012368",
+        "Twin Pendukung: 114883",
+        "Paket 4D Jitu: 1324"
+      ]
+    },
     {
       "id": "hokidraw_14379_4d_p0",
       "marketId": "hokidraw",
@@ -699,7 +727,8 @@
         "132688 (twin 8)",
         "31241 (twin 1)",
         "35205 (twin 5)"
-      ]
+      ],
+      "isArchived": true
     },
     {
       "id": "hokidraw_14231_1798224110024",
