@@ -1,9 +1,81 @@
 {
   "version": 1,
   "marketId": "hokidraw",
-  "updatedAt": 1798754630801,
-  "totalRecords": 746,
+  "updatedAt": 1798857560060,
+  "totalRecords": 755,
   "records": [
+    {
+      "period": "14407",
+      "dateTime": "Saturday, 2 January 2027 at 09:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "09:00 AM",
+      "number": "95413",
+      "createdAt": 1798857555403
+    },
+    {
+      "period": "14406",
+      "dateTime": "Saturday, 2 January 2027 at 08:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "08:00 AM",
+      "number": "42638",
+      "createdAt": 1798857555403
+    },
+    {
+      "period": "14405",
+      "dateTime": "Saturday, 2 January 2027 at 07:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "07:00 AM",
+      "number": "91173",
+      "createdAt": 1798857555404
+    },
+    {
+      "period": "14404",
+      "dateTime": "Saturday, 2 January 2027 at 06:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "06:00 AM",
+      "number": "41835",
+      "createdAt": 1798857555404
+    },
+    {
+      "period": "14403",
+      "dateTime": "Saturday, 2 January 2027 at 05:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "05:00 AM",
+      "number": "11026",
+      "createdAt": 1798857555404
+    },
+    {
+      "period": "14402",
+      "dateTime": "Saturday, 2 January 2027 at 04:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "04:00 AM",
+      "number": "86605",
+      "createdAt": 1798857555404
+    },
+    {
+      "period": "14401",
+      "dateTime": "Saturday, 2 January 2027 at 03:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "03:00 AM",
+      "number": "15918",
+      "createdAt": 1798857555404
+    },
+    {
+      "period": "14400",
+      "dateTime": "Saturday, 2 January 2027 at 02:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "02:00 AM",
+      "number": "80142",
+      "createdAt": 1798857555404
+    },
+    {
+      "period": "14399",
+      "dateTime": "Saturday, 2 January 2027 at 01:00 AM",
+      "dateOnly": "Saturday, 2 January 2027 at",
+      "timeOnly": "01:00 AM",
+      "number": "21028",
+      "createdAt": 1798857555405
+    },
     {
       "period": "14379",
       "dateTime": "Friday, 1 January 2027 at 05:00 AM",
